@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: sky
+description: null
+fieldLayouts:
+  8e4b8336-0ede-403c-a52b-1e91b2c525b3:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26866-eef3-77eb-9424-03c99074e1fb # Facebook handle
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: Handle
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: eb275859-68b6-4905-b112-55a80739b2fc
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 4015d9f5-3e03-4112-8f8c-c803a6abaf11
+        userCondition: null
+handle: facebook
+hasTitleField: false
+icon: share-nodes
+name: Facebook
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: Facebook
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: 'Facebook: {facebookHandle}'

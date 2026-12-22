@@ -1,0 +1,24 @@
+defaultPlacement: end
+enableVersioning: false
+entryTypes:
+  - uid: da3f2803-20dc-497d-a972-e8addbff8d18 # Page
+handle: pages
+maxAuthors: 1
+minAuthors: 1
+name: Pages
+previewTargets:
+  - label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  b7562092-004c-420b-9833-77c71ec13f3c: # Craft
+    enabledByDefault: true
+    hasUrls: true
+    route: null
+    template: default
+    uriFormat: "{parent.uri ?? ''}{parent ? '/'}{slug}"
+structure:
+  maxLevels: null
+  uid: 153a00a9-8812-41d7-a85f-1c0a78a91a49
+type: structure
+workflow: null

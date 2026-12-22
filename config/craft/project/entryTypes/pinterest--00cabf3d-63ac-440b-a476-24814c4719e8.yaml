@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: sky
+description: null
+fieldLayouts:
+  59c54861-53c9-4492-bd0a-d672904e0e26:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26866-f122-7c39-9480-a0588055928d # Pinterest handle
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: URL
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 83005ab5-7c28-4720-9f37-a833bd813cc1
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 759f9b70-4291-4ae9-a8e9-689ac34401a8
+        userCondition: null
+handle: pinterest
+hasTitleField: false
+icon: share-nodes
+name: Pinterest
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: Pinterest
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: 'Pinterest: {pinterestHandle}'

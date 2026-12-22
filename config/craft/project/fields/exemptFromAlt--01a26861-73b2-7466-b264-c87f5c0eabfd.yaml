@@ -1,0 +1,14 @@
+handle: exemptFromAlt
+instructions: "When enabled, this image won't show up in the control panel dashboard as an image that misses alt text. Images without an alt text will automatically be hidden for screen readers."
+name: Exempt
+searchable: true
+settings:
+  default: false
+  offLabel: null
+  onLabel: "This image doesn't need an alt text."
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

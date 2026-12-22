@@ -1,0 +1,91 @@
+handle: socialMedia
+instructions: null
+name: 'Social media'
+searchable: true
+settings:
+  createButtonLabel: 'Add account'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - 6b61ed7d-44a0-4c83-99ae-4afb6081a980 # Email
+        -
+          - group
+          - Main
+    - __assoc__:
+        -
+          - uid
+          - 19f79d4a-b994-4e72-ac4c-fe0f6b0b2e29 # Facebook
+        -
+          - group
+          - Main
+    - __assoc__:
+        -
+          - uid
+          - d81f1165-3078-4827-953c-c6c7000d9f47 # GitHub
+        -
+          - group
+          - Main
+    - __assoc__:
+        -
+          - uid
+          - 52bb4ec2-4dc4-4861-ad9f-c9e65d31b3b4 # Instagram
+        -
+          - group
+          - Main
+    - __assoc__:
+        -
+          - uid
+          - 2f341ff3-a8ef-4a45-966b-13cdfa518b1e # LinkedIn
+        -
+          - group
+          - Main
+    - __assoc__:
+        -
+          - uid
+          - 04bb55a5-921a-4005-8070-c21e2fc8e77d # Mastodon
+        -
+          - group
+          - Main
+    - __assoc__:
+        -
+          - uid
+          - 00cabf3d-63ac-440b-a476-24814c4719e8 # Pinterest
+        -
+          - group
+          - Main
+    - __assoc__:
+        -
+          - uid
+          - 58c47599-8c3f-4e74-85c2-0d527335cd66 # Vimeo
+        -
+          - group
+          - Main
+    - __assoc__:
+        -
+          - uid
+          - ecae9200-3e32-4c54-abe7-48af329b4505 # X
+        -
+          - group
+          - Main
+    - __assoc__:
+        -
+          - uid
+          - 67a48d30-fc9b-4418-83a8-cc1c977141bf # YouTube
+        -
+          - group
+          - Main
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Matrix
+warning: null

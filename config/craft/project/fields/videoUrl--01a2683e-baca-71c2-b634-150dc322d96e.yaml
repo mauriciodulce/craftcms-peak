@@ -1,0 +1,17 @@
+handle: videoUrl
+instructions: null
+name: Video
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: 'https://www.youtube.com/watch?v=…'
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\PlainText
+warning: null

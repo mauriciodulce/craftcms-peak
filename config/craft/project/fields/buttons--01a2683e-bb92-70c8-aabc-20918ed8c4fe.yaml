@@ -1,0 +1,25 @@
+handle: buttons
+instructions: null
+name: Buttons
+searchable: true
+settings:
+  createButtonLabel: 'Add button'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - 459e3599-3e1f-4322-b120-76626c7bb244 # Button
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Matrix
+warning: null

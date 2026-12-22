@@ -1,0 +1,52 @@
+altTranslationKeyFormat: null
+altTranslationMethod: none
+assetTransformer: null
+disk: favicons
+fieldLayouts:
+  fb82dee0-88c8-4f93-9fb6-7383f7c17fd1:
+    cardThumbAlignment: end
+    cardThumbStyle: auto
+    tabs:
+      - elementCondition: null
+        elements:
+          - autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\Assets\AssetTitleField
+            uid: 7b8f7440-632a-4cfa-87ed-5ac2c975c871
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 460df6f9-8e94-46c1-8441-03a0fdaba9ae
+        userCondition: null
+handle: favicons
+hasUrls: true
+name: Favicons
+propagationMethod: custom
+sortOrder: 3
+subpath: ''
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

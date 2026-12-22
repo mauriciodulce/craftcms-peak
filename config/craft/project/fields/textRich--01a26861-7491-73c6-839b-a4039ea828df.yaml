@@ -1,0 +1,53 @@
+handle: textRich
+instructions: null
+name: 'Text rich'
+searchable: true
+settings:
+  advancedLinkFields:
+    - target
+    - rel
+  availableTransforms: '*'
+  availableVolumes: '*'
+  characterLimit: null
+  css: null
+  cssFile: null
+  defaultTransform: null
+  defaultUploadLocationSubpath: null
+  defaultUploadLocationVolume: null
+  fullGraphqlData: true
+  headingLevels:
+    - 2
+    - 3
+  htmlSanitizer: null
+  imageEntryTypeUid: null
+  imageFieldUid: null
+  imageMode: img
+  js: null
+  jsFile: null
+  options: null
+  parseEmbeds: false
+  sanitizeHtml: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  showWordCount: false
+  sourceEditingGroups:
+    - __ADMINS__
+  toolbar:
+    - heading
+    - '|'
+    - bold
+    - italic
+    - '|'
+    - bulletedList
+    - numberedList
+    - '|'
+    - removeFormat
+    - link
+    - '|'
+    - sourceEditing
+  wordLimit: null
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Ckeditor\Field
+warning: null

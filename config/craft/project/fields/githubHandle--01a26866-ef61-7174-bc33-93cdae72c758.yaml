@@ -1,0 +1,18 @@
+handle: githubHandle
+instructions: null
+name: 'GitHub handle'
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  prefix: 'https://www.github.com/'
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: App\Fields\PrefixedText
+warning: null

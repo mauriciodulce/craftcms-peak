@@ -1,0 +1,77 @@
+allowLineBreaksInTitles: false
+color: yellow
+description: null
+fieldLayouts:
+  53840eef-6a36-4a35-8d4e-86900ca3cf19:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-badf-7cd9-8b16-f1e66087082d # Size
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: e3feefb2-56df-4116-a78a-7a16043d86c1
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-baca-71c2-b634-150dc322d96e # Video
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 1c745dd8-308e-4432-8278-e56b70220ef0
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-ba53-7d74-8266-a22dc25775f2 # Caption
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 2b6963a4-0093-4898-986d-78ad5502ee14
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: cd3b0966-c447-4e4c-9508-d62540b9e453
+        userCondition: null
+handle: video
+hasTitleField: false
+icon: video
+name: Video
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: Video
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: Video

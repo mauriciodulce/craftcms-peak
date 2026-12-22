@@ -1,0 +1,144 @@
+dateModified: 1797972980
+elementSources:
+  CraftCms\Cms\Entry\Elements\Entry:
+    - disabled: true
+      key: '*'
+      page: Collections
+      type: native
+    - key: 'section:4897611f-655e-4d9e-b482-31efa737d1f5' # Pages
+      page: Collections
+      type: native
+    - key: 'section:f12da5e0-520b-4507-9693-4f2b5c380d40' # Main navigation
+      page: Navigation
+      type: native
+    - key: 'section:2f3abaf0-0e2c-4751-92de-b2ed62e3fac2' # Browser appearance
+      page: Globals
+      type: native
+    - key: 'section:5871b8c6-c58e-42ca-be9a-2681bb5c3909' # Configuration
+      page: Globals
+      type: native
+    - key: 'section:a549b41b-9996-4d01-a704-bb3b2bd09d36' # Social media
+      page: Globals
+      type: native
+elementSourcesPages:
+  CraftCms\Cms\Entry\Elements\Entry:
+    Collections:
+      icon: layer-group
+    Globals:
+      icon: globe
+    Navigation:
+      icon: sitemap
+meta:
+  __names__:
+    0c111455-d333-4b1b-b141-6e3441c138b1: Images # Images
+    00cabf3d-63ac-440b-a476-24814c4719e8: Pinterest # Pinterest
+    0cf2e888-c2b4-4669-97de-0eb7f6b9c40c: Video # Video
+    0ecf55b1-f57f-44d5-9bc7-5986e8074419: Table # Table
+    01a2683e-ba24-7afd-a505-31d1e338ea4e: Heading # Heading
+    01a2683e-ba43-7df7-8bff-e8d52818dbbe: Text # Text
+    01a2683e-ba53-7d74-8266-a22dc25775f2: Caption # Caption
+    01a2683e-ba77-7035-ac0d-e9f299245226: Author # Author
+    01a2683e-baa0-7506-8eb4-76cb991e3454: Quote # Quote
+    01a2683e-baca-71c2-b634-150dc322d96e: Video # Video
+    01a2683e-badf-7cd9-8b16-f1e66087082d: Size # Size
+    01a2683e-bafa-777c-847e-d3a9636d1d17: Image # Image
+    01a2683e-bb4d-746a-bc03-a0df9ddad2ce: 'Copyright since' # Copyright since
+    01a2683e-bb10-7866-ae37-0483bd747487: Button # Button
+    01a2683e-bb22-71ef-8029-4c6db5fed3c8: Link # Link
+    01a2683e-bb35-7991-804b-f0aba2e586af: 'Copyright name' # Copyright name
+    01a2683e-bb92-70c8-aabc-20918ed8c4fe: Buttons # Buttons
+    01a2683e-e5fe-753b-9f89-ec7146af7257: 'Page builder' # Page builder
+    01a2683e-e57b-7d3b-9a18-7bca639dbe78: Cards # Cards
+    01a2683e-e598-7800-83eb-32fa5cd1fc85: Article # Article
+    01a2687f-1290-746a-974a-7e6b2752ad0b: 'Button type' # Button type
+    01a26845-ac03-7014-8a73-17aa0c4f5b9e: 'Disable telephone detection' # Disable telephone detection
+    01a26845-ac6c-72cc-95ab-b9536aab8c9f: 'Display standalone' # Display standalone
+    01a26845-ac26-75fb-bcef-45ff3e166c12: 'Disable e-mail detection' # Disable e-mail detection
+    01a26845-ac48-7c0c-a8a5-e8994f9d985f: 'Disable address detection' # Disable address detection
+    01a26845-ac89-746a-adb7-560171bcdbcf: 'Use favicons' # Use favicons
+    01a26845-acb8-72f5-89c3-68bad9f892ff: 'Favicon SVG' # Favicon SVG
+    01a26846-24ae-7887-a6d4-706230b3aef3: Background # Background
+    01a26846-24e6-70e1-87c7-4757db38ba4f: 'Safari icon' # Safari icon
+    01a26846-250c-7aac-9624-4c11625c7af2: 'Override 180x180' # Override 180x180
+    01a26846-2530-70a7-8b6c-8c5eaa9aaa48: 'Android Chrome icon' # Android Chrome icon
+    01a26853-c1be-7e18-a1f7-c7692276bfac: 'Privacy statement (PDF)' # Privacy statement (PDF)
+    01a26853-c1e9-7d95-92c5-5786cf12b545: 'Privacy statement (entry)' # Privacy statement (entry)
+    01a26853-c23e-7439-95dd-3b06c720dc78: 'Cookie notice (PDF)' # Cookie notice (PDF)
+    01a26853-c170-7568-8b90-0fcbae6c2c4d: 'Form Mail Logo' # Form Mail Logo
+    01a26853-c192-7e6e-9c0f-f7a5e537a345: 'Privacy statement' # Privacy statement
+    01a26853-c211-746e-a992-1ca7ab93e4b6: 'Cookie notice' # Cookie notice
+    01a26853-c260-7d3f-bd7e-49a3e9376165: 'Cookie notice (entry)' # Cookie notice (entry)
+    01a26856-8fe4-739d-be61-02aee9f1f287: Copyright # Copyright
+    01a26856-904a-7c87-b31b-5e9fdc0f9a8b: 'Cookie notice' # Cookie notice
+    01a26856-9021-7df3-a642-5ce6723242b2: 'Privacy statement' # Privacy statement
+    01a26859-2ebc-72dd-a953-b537b3908c6a: 'Social media' # Social media
+    01a26861-73b2-7466-b264-c87f5c0eabfd: Exempt # Exempt
+    01a26861-74c5-7d22-91e7-97857c563d64: 'Text basic' # Text basic
+    01a26861-745d-7302-8f7c-be926a4b80d2: Entry # Entry
+    01a26861-7491-73c6-839b-a4039ea828df: 'Text rich' # Text rich
+    01a26861-7501-7e08-b0f1-ddc5c63f2182: 'First row as header' # First row as header
+    01a26861-7539-7789-a95a-3ffccaae8966: 'First column as header' # First column as header
+    01a26861-7564-7200-952d-091e9005a85d: Table # Table
+    01a26866-ee61-73ca-874b-b903e978630e: 'Email handle' # Email handle
+    01a26866-eef3-77eb-9424-03c99074e1fb: 'Facebook handle' # Facebook handle
+    01a26866-ef61-7174-bc33-93cdae72c758: 'GitHub handle' # GitHub handle
+    01a26866-efcd-7b89-92b2-9a641aba6b32: 'Instagram handle' # Instagram handle
+    01a26866-f0b7-731a-a339-d82892e7867d: 'Mastodon handle' # Mastodon handle
+    01a26866-f03d-7020-84d0-f4469984d93c: 'LinkedIn handle' # LinkedIn handle
+    01a26866-f27e-7578-ae0e-ba426e90d121: 'YouTube handle' # YouTube handle
+    01a26866-f122-7c39-9480-a0588055928d: 'Pinterest handle' # Pinterest handle
+    01a26866-f198-7856-8e2c-82e69acb627e: 'Vimeo handle' # Vimeo handle
+    01a26866-f212-7eb8-8b0f-630771a00b83: 'X handle' # X handle
+    01a26866-f330-71b6-b691-59006f677f04: 'Social media' # Social media
+    2f3abaf0-0e2c-4751-92de-b2ed62e3fac2: 'Browser appearance' # Browser appearance
+    2f341ff3-a8ef-4a45-966b-13cdfa518b1e: LinkedIn # LinkedIn
+    04bb55a5-921a-4005-8070-c21e2fc8e77d: Mastodon # Mastodon
+    4c98cd95-9cca-444c-95da-11a21c037c8f: Craft # Craft
+    6b61ed7d-44a0-4c83-99ae-4afb6081a980: Email # Email
+    6b90b0d4-9029-42b4-9a7e-618585cac22f: Card # Card
+    7ff5bba5-f09f-4be5-8772-5b775bc6e302: Favicons # Favicons
+    9da492a3-ea09-4ffa-824b-b6bd88c00dc6: Configuration # Configuration
+    9eff3bb0-b4f4-4123-8e30-c6233babbed7: Article # Article
+    19f79d4a-b994-4e72-ac4c-fe0f6b0b2e29: Facebook # Facebook
+    52bb4ec2-4dc4-4861-ad9f-c9e65d31b3b4: Instagram # Instagram
+    58c47599-8c3f-4e74-85c2-0d527335cd66: Vimeo # Vimeo
+    67a48d30-fc9b-4418-83a8-cc1c977141bf: YouTube # YouTube
+    73c83f68-ac0c-492e-9dbe-785e62b9b7d8: 'Navigation item' # Navigation item
+    88c4b38f-fdac-45db-bffa-4982caa25734: Files # Files
+    459e3599-3e1f-4322-b120-76626c7bb244: Button # Button
+    966e3820-836d-418f-a800-820c7e56494a: Buttons # Buttons
+    2923d8a4-20f7-4628-8029-52dbffd4d7dc: 'Social media' # Social media
+    5871b8c6-c58e-42ca-be9a-2681bb5c3909: Configuration # Configuration
+    7360f663-9e11-410e-9dfb-e391165f729e: 'Pull quote' # Pull quote
+    27058ee4-6676-47e2-aeed-20a29fd0e73a: 'Browser appearance' # Browser appearance
+    4897611f-655e-4d9e-b482-31efa737d1f5: Pages # Pages
+    a549b41b-9996-4d01-a704-bb3b2bd09d36: 'Social media' # Social media
+    b0013d7b-6c4d-4c3e-883a-d589b5832b65: Image # Image
+    b23f5c0a-190a-4ecf-9215-899049769af0: Cards # Cards
+    b7562092-004c-420b-9833-77c71ec13f3c: Craft # Craft
+    d81f1165-3078-4827-953c-c6c7000d9f47: GitHub # GitHub
+    da3f2803-20dc-497d-a972-e8addbff8d18: Page # Page
+    ecae9200-3e32-4c54-abe7-48af329b4505: X # X
+    f12da5e0-520b-4507-9693-4f2b5c380d40: 'Main navigation' # Main navigation
+    faae61e6-8703-4f45-8f03-cc6bb16af1a2: 'Public Schema' # Public Schema
+plugins:
+  ckeditor:
+    edition: standard
+    enabled: true
+    migrationsHash: 7ba6b05a9d891fbf6ee1d1cd07ba3d6301b7d47b
+    schemaVersion: 6.0.0.0
+system:
+  configMigrations:
+    - 2026_12_08_000000_grant_access_mcp_and_access_graphql_permissions
+    - 2026_12_14_000000_add_graphql_status_and_endpoint
+  edition: pro
+  migrationsHash: 6de2e75c4738d2f17647f23efe385712d7656b12
+  name: Craft
+  timeZone: UTC
+users:
+  allowPublicRegistration: false
+  defaultGroup: null
+  photoSubpath: null
+  photoVolumeUid: null
+  require2fa: false
+  requireEmailVerification: true

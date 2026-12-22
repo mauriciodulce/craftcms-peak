@@ -1,0 +1,52 @@
+altTranslationKeyFormat: null
+altTranslationMethod: none
+assetTransformer: null
+disk: files
+fieldLayouts:
+  3f4ce3a7-f755-4d30-9452-f5ed93cc73fb:
+    cardThumbAlignment: end
+    cardThumbStyle: auto
+    tabs:
+      - elementCondition: null
+        elements:
+          - autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\Assets\AssetTitleField
+            uid: 787a5292-fe72-42d4-9a38-737d893af438
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 9cd6c8a5-b27c-46ca-87ef-73d850fbb997
+        userCondition: null
+handle: files
+hasUrls: true
+name: Files
+propagationMethod: custom
+sortOrder: 2
+subpath: ''
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

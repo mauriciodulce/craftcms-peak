@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: sky
+description: null
+fieldLayouts:
+  2995edf6-0349-4b59-b066-cdbabbd2c002:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26866-f03d-7020-84d0-f4469984d93c # LinkedIn handle
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: Handle
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 2dc7b9f2-2e36-4fa0-869e-68160f252cd3
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: dccdd600-fb80-45a5-aa2a-569319404e0d
+        userCondition: null
+handle: linkedin
+hasTitleField: false
+icon: share-nodes
+name: LinkedIn
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: LinkedIn
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: 'LinkedIn: {linkedinHandle}'

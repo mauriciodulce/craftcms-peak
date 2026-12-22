@@ -1,0 +1,24 @@
+handle: button
+instructions: null
+name: Button
+searchable: true
+settings:
+  advancedFields:
+    - target
+    - title
+    - ariaLabel
+  fullGraphqlData: true
+  maxLength: 255
+  showLabelField: true
+  types:
+    - entry
+    - url
+    - email
+    - tel
+    - sms
+    - asset
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\Link
+warning: null

@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: sky
+description: null
+fieldLayouts:
+  c9945401-5d06-46f1-a5b2-66da9b41a9ae:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26866-f212-7eb8-8b0f-630771a00b83 # X handle
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: Handle
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: ac62239c-fdaf-4d6c-aac0-056144605878
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 20cf8d80-8d17-4060-ba41-7ed053f5fa85
+        userCondition: null
+handle: x
+hasTitleField: false
+icon: share-nodes
+name: X
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: X
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: 'X: {xHandle}'

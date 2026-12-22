@@ -1,0 +1,8 @@
+baseUrl: $APP_URL
+handle: default
+hasUrls: true
+language: en
+name: Craft
+primary: true
+siteGroup: 4c98cd95-9cca-444c-95da-11a21c037c8f # Craft
+sortOrder: 1

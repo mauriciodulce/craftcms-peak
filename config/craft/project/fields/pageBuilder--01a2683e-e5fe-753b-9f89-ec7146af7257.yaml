@@ -1,0 +1,35 @@
+handle: pageBuilder
+instructions: null
+name: 'Page builder'
+searchable: true
+settings:
+  createButtonLabel: 'Add block'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - 9eff3bb0-b4f4-4123-8e30-c6233babbed7 # Article
+        -
+          - group
+          - 'Image and text'
+    - __assoc__:
+        -
+          - uid
+          - b23f5c0a-190a-4ecf-9215-899049769af0 # Cards
+        -
+          - group
+          - Interactive
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Matrix
+warning: null

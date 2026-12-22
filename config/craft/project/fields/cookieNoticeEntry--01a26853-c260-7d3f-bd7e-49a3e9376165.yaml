@@ -1,0 +1,25 @@
+handle: cookieNoticeEntry
+instructions: null
+name: 'Cookie notice (entry)'
+searchable: true
+settings:
+  allowSelfRelations: false
+  branchLimit: null
+  defaultPlacement: end
+  maintainHierarchy: false
+  maxRelations: 1
+  minRelations: null
+  selectionLabel: 'Choose an entry'
+  showSearchInput: true
+  showSiteMenu: false
+  showUnpermittedSections: false
+  sources: '*'
+  targetSiteId: null
+  thumbSize: null
+  validateRelatedElements: false
+  viewMode: list
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\Entries
+warning: null

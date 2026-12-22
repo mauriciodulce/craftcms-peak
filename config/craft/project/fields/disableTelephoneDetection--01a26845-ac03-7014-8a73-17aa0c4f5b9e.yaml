@@ -1,0 +1,14 @@
+handle: disableTelephoneDetection
+instructions: 'Disables phone number detection.'
+name: 'Disable telephone detection'
+searchable: true
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

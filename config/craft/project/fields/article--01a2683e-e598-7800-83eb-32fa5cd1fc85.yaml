@@ -1,0 +1,91 @@
+handle: article
+instructions: null
+name: Article
+searchable: true
+settings:
+  advancedLinkFields:
+    - target
+  availableTransforms: '*'
+  availableVolumes: '*'
+  characterLimit: null
+  css: null
+  cssFile: null
+  defaultTransform: null
+  defaultUploadLocationSubpath: null
+  defaultUploadLocationVolume: null
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - 966e3820-836d-418f-a800-820c7e56494a # Buttons
+        -
+          - expanded
+          - false
+    - __assoc__:
+        -
+          - uid
+          - 7360f663-9e11-410e-9dfb-e391165f729e # Pull quote
+        -
+          - expanded
+          - false
+    - __assoc__:
+        -
+          - uid
+          - 0ecf55b1-f57f-44d5-9bc7-5986e8074419 # Table
+        -
+          - expanded
+          - false
+    - __assoc__:
+        -
+          - uid
+          - b0013d7b-6c4d-4c3e-883a-d589b5832b65 # Image
+        -
+          - expanded
+          - false
+    - __assoc__:
+        -
+          - uid
+          - 0cf2e888-c2b4-4669-97de-0eb7f6b9c40c # Video
+        -
+          - expanded
+          - false
+  fullGraphqlData: true
+  headingLevels:
+    - 1
+    - 2
+    - 3
+  htmlSanitizer: null
+  imageEntryTypeUid: null
+  imageFieldUid: null
+  imageMode: img
+  js: null
+  jsFile: null
+  options: null
+  parseEmbeds: false
+  sanitizeHtml: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  showWordCount: false
+  sourceEditingGroups:
+    - __ADMINS__
+  toolbar:
+    - heading
+    - '|'
+    - bold
+    - italic
+    - '|'
+    - bulletedList
+    - numberedList
+    - blockQuote
+    - '|'
+    - link
+    - removeFormat
+    - '|'
+    - createEntry
+    - sourceEditing
+  wordLimit: null
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Ckeditor\Field
+warning: null

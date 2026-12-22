@@ -1,0 +1,33 @@
+handle: buttonType
+instructions: null
+name: 'Button type'
+searchable: true
+settings:
+  customOptions: false
+  iconsOnly: false
+  options:
+    - __assoc__:
+        -
+          - label
+          - Button
+        -
+          - value
+          - button
+        -
+          - default
+          - true
+    - __assoc__:
+        -
+          - label
+          - Inline
+        -
+          - value
+          - inline
+        -
+          - default
+          - false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\ButtonGroup
+warning: null

@@ -1,0 +1,73 @@
+allowLineBreaksInTitles: false
+color: orange
+description: null
+fieldLayouts:
+  bfb771b2-6bb1-4a93-931c-39566ac5817a:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\Entries\EntryTitleField
+            uid: 6e5a012e-a7ca-4f29-a64a-8ad58755ee20
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-bb22-71ef-8029-4c6db5fed3c8 # Link
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 560aa189-7821-4011-b06e-797c7ce9e3fb
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: b8c16721-83cb-4879-87f2-e885c38215dc
+        userCondition: null
+handle: navItem
+hasTitleField: true
+icon: link
+name: 'Navigation item'
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

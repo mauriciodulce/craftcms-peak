@@ -1,0 +1,21 @@
+defaultPlacement: end
+enableVersioning: false
+entryTypes:
+  - uid: 9da492a3-ea09-4ffa-824b-b6bd88c00dc6 # Configuration
+handle: configuration
+maxAuthors: 1
+minAuthors: 1
+name: Configuration
+previewTargets:
+  - label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  b7562092-004c-420b-9833-77c71ec13f3c: # Craft
+    enabledByDefault: true
+    hasUrls: false
+    route: null
+    template: null
+    uriFormat: null
+type: single
+workflow: null

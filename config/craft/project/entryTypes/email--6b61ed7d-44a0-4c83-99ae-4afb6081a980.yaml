@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: sky
+description: null
+fieldLayouts:
+  081d11dc-7441-4cac-bdaf-7d4428e895d6:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26866-ee61-73ca-874b-b903e978630e # Email handle
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: Email
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: e30099d3-69d6-47a9-872f-3497da564244
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 44e1a8ba-cbce-41a0-8fd8-97fd2e965cb1
+        userCondition: null
+handle: email
+hasTitleField: false
+icon: share-nodes
+name: Email
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: Email
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: 'Email: {emailHandle}'

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "baseBranchPatterns": ["main"],
+  "extends": [
+    "config:recommended",
+    "schedule:daily",
+    ":dependencyDashboard"
+  ],
+  "timezone": "America/Bogota",
+  "automerge": true,
+  "automergeType": "pr",
+  "labels": ["dependencies"],
+  "commitMessageAction": "⬆️ Bump",
+  "commitMessageTopic": "{{depName}}",
+  "ignorePaths": [
+    "**/node_modules/**",
+    "**/vendor/**",
+    "**/storage/**"
+  ],
+  "packageRules": [
+    {
+      "description": "Majors: only when ticked in the Dependency Dashboard",
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    },
+    {
+      "description": "Craft CMS and first-party plugins in one PR: they are pinned to the same release (6.0 is in beta)",
+      "matchManagers": ["composer"],
+      "matchPackageNames": ["craftcms/cms", "craftcms/ckeditor"],
+      "groupName": "Craft CMS",
+      "automerge": false
+    },
+    {
+      "description": "Laravel framework and first-party packages in one PR (Craft 6 runs on Laravel)",
+      "matchManagers": ["composer"],
+      "matchPackageNames": ["laravel/{/,}**"],
+      "groupName": "Laravel"
+    },
+    {
+      "groupName": "Alpine.js",
+      "matchPackageNames": [
+        "alpinejs{/,}**",
+        "@alpinejs/{/,}**",
+        "@types/alpinejs{/,}**"
+      ]
+    },
+    {
+      "groupName": "Tailwind CSS",
+      "matchPackageNames": [
+        "tailwindcss{/,}**",
+        "@tailwindcss/{/,}**"
+      ]
+    }
+  ]
+}

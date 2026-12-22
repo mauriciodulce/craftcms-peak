@@ -1,0 +1,18 @@
+defaultPlacement: end
+enableVersioning: false
+entryTypes:
+  - uid: 27058ee4-6676-47e2-aeed-20a29fd0e73a # Browser appearance
+handle: browserAppearance
+maxAuthors: null
+minAuthors: 0
+name: 'Browser appearance'
+propagationMethod: all
+siteSettings:
+  b7562092-004c-420b-9833-77c71ec13f3c: # Craft
+    enabledByDefault: true
+    hasUrls: false
+    route: null
+    template: null
+    uriFormat: null
+type: single
+workflow: null

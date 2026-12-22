@@ -1,0 +1,109 @@
+allowLineBreaksInTitles: false
+color: yellow
+description: null
+fieldLayouts:
+  aeca8ae5-3181-4041-b79a-3347d77dfd4a:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-badf-7cd9-8b16-f1e66087082d # Size
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: a37e7d84-3295-456c-a0b4-91d2f52824d7
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26861-7501-7e08-b0f1-ddc5c63f2182 # First row as header
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: a6be5507-8a74-4e78-a157-ab4040221060
+            userCondition: null
+            warning: null
+            width: 50
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26861-7539-7789-a95a-3ffccaae8966 # First column as header
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 5d04291b-1976-4fef-a2bb-5defb99a2633
+            userCondition: null
+            warning: null
+            width: 50
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26861-7564-7200-952d-091e9005a85d # Table
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: c410db7a-9520-4f82-8c53-99d0a0f8164d
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-ba53-7d74-8266-a22dc25775f2 # Caption
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 23d5a1c4-9181-48b6-9f70-9240c2d30652
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 3eb4d2fd-256f-4219-8f0d-cc26c6e968e2
+        userCondition: null
+handle: table
+hasTitleField: false
+icon: table
+name: Table
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: Table
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: Table

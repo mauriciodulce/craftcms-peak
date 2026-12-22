@@ -1,0 +1,77 @@
+allowLineBreaksInTitles: false
+color: yellow
+description: null
+fieldLayouts:
+  524cc4ab-297c-43ac-b9e1-4fb24992beb3:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-badf-7cd9-8b16-f1e66087082d # Size
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 4cd2be68-8186-490b-9323-94961b162c98
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-baa0-7506-8eb4-76cb991e3454 # Quote
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 6a97942c-6c64-4b8a-9fcf-3914c610f429
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-ba77-7035-ac0d-e9f299245226 # Author
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 943579a9-e7a4-40f3-9416-dcffa097d1f4
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: a40977d7-6776-4380-9b74-ef2d872864dc
+        userCondition: null
+handle: pullQuote
+hasTitleField: false
+icon: quote-left
+name: 'Pull quote'
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: 'Pull quote'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: 'Pull quote'

@@ -1,0 +1,17 @@
+handle: copyrightSince
+instructions: 'The website will add ` - current_year ` if they differ.'
+name: 'Copyright since'
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: 4
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: '2020'
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\PlainText
+warning: null

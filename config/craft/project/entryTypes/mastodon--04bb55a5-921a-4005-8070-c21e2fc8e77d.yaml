@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: sky
+description: null
+fieldLayouts:
+  1aa1e108-f08f-4c23-9ba9-9654299f1fad:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26866-f0b7-731a-a339-d82892e7867d # Mastodon handle
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: URL
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 604baac8-e1ca-4720-a1a8-bb77ac80f769
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: d7f95f5e-3d92-4c3f-855d-a01a3a7b5231
+        userCondition: null
+handle: mastodon
+hasTitleField: false
+icon: share-nodes
+name: Mastodon
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: Mastodon
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: 'Mastodon: {mastodonHandle}'

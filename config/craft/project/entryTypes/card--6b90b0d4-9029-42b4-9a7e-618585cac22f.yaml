@@ -1,0 +1,93 @@
+allowLineBreaksInTitles: false
+color: yellow
+description: null
+fieldLayouts:
+  5d908897-4630-4402-926a-9747c65940bc:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-ba24-7afd-a505-31d1e338ea4e # Heading
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: aafb7f80-00bb-4cc7-8abd-6ea899b1c358
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-ba43-7df7-8bff-e8d52818dbbe # Text
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 8a900e73-c4d3-4170-893d-562983d82adc
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-bb10-7866-ae37-0483bd747487 # Button
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 84b48635-a92d-42ad-b30f-993d9863c498
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2687f-1290-746a-974a-7e6b2752ad0b # Button type
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 09b7e173-ecd1-41a2-ae45-35cd2fbb0023
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 3ec4fed1-2048-4014-bba1-ee75e2176467
+        userCondition: null
+handle: card
+hasTitleField: false
+icon: square
+name: Card
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: Card
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{heading}'

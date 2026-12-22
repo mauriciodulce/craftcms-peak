@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: sky
+description: null
+fieldLayouts:
+  945f7052-a8a6-4d4d-a3cc-196a0eea9c4d:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26866-ef61-7174-bc33-93cdae72c758 # GitHub handle
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: Handle
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 10227456-516d-4250-9f3f-a1955183cbe0
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 0b0b5d0a-416d-43d3-b1ec-2326126cf01d
+        userCondition: null
+handle: github
+hasTitleField: false
+icon: share-nodes
+name: GitHub
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: GitHub
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: 'GitHub: {githubHandle}'

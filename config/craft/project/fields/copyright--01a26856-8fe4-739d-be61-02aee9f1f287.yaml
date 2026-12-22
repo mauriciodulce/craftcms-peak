@@ -1,0 +1,104 @@
+handle: copyright
+instructions: 'Copyright configuration options.'
+name: Copyright
+searchable: true
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 71f96f1a-d3fd-45dd-aaa9-86917b70d0d3
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 88c98541-87dc-41c2-b391-e8bf53a5cc5b
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 17a4bcef-c536-408a-a9d9-d1c8e2a288cb
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-12T03:40:33+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2683e-bb35-7991-804b-f0aba2e586af # Copyright name
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 236e9da4-2649-4575-a301-dc5499b7d947
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-12T03:40:33+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            14:
+                              - fieldUid
+                              - 01a2683e-bb4d-746a-bc03-a0df9ddad2ce # Copyright since
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 31ae3971-49af-4191-a2bf-71d897bec980
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-12T03:40:33+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a26853-c170-7568-8b90-0fcbae6c2c4d # Form Mail Logo
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

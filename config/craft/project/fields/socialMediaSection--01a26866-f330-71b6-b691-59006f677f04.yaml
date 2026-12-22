@@ -1,0 +1,60 @@
+handle: socialMediaSection
+instructions: 'Configure social media links.'
+name: 'Social media'
+searchable: true
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 6f7487da-c310-455c-aa35-0b526d96f760
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - b7cbd6c2-8799-44d0-b7a9-fe504df855e0
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - b548b2d6-223a-43d7-af1c-ca825a849e5f
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-12T03:58:27+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a26859-2ebc-72dd-a953-b537b3908c6a # Social media
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

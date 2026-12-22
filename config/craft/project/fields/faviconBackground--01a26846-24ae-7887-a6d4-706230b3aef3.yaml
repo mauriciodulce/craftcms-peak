@@ -1,0 +1,24 @@
+handle: faviconBackground
+instructions: 'The PWA-icons will use the full color SVG with this color as a background.'
+name: Background
+searchable: true
+settings:
+  allowCustomAlpha: false
+  allowCustomColors: true
+  fullGraphqlData: true
+  palette:
+    - __assoc__:
+        -
+          - color
+          - '#ffffff'
+        -
+          - label
+          - White
+        -
+          - default
+          - true
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\Color
+warning: null

@@ -1,0 +1,140 @@
+handle: privacyStatement
+instructions: 'Configure an optional privacy statement.'
+name: 'Privacy statement'
+searchable: true
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - af41e12c-de10-4f67-88e7-e4706b237d19
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - ecabffef-1c98-4b0a-8d8e-f990c01281cf
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - c3663b15-4428-424c-a56d-3f8103c71157
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-12T03:40:33+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a26853-c192-7e6e-9c0f-f7a5e537a345 # Privacy statement
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 5ea28377-deb6-468a-a384-3c210439d93b
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-12T03:40:33+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, 5871445c-763e-4291-a036-cfca7f10dc18], [operator, in], [values, [pdf]], [fieldUid, 01a26853-c192-7e6e-9c0f-f7a5e537a345], [layoutElementUid, c3663b15-4428-424c-a56d-3f8103c71157]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a26853-c1be-7e18-a1f7-c7692276bfac # Privacy statement (PDF)
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - aab540a9-c129-4729-a82d-870651dedc98
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-12T03:40:33+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, 8a36be09-4680-4168-aa5f-f50803495bc2], [operator, in], [values, [entry]], [fieldUid, 01a26853-c192-7e6e-9c0f-f7a5e537a345], [layoutElementUid, c3663b15-4428-424c-a56d-3f8103c71157]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a26853-c1e9-7d95-92c5-5786cf12b545 # Privacy statement (entry)
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

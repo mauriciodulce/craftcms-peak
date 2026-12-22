@@ -1,0 +1,14 @@
+handle: firstRowHeaders
+instructions: null
+name: 'First row as header'
+searchable: true
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

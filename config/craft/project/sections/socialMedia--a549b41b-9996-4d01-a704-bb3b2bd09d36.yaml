@@ -1,0 +1,21 @@
+defaultPlacement: end
+enableVersioning: false
+entryTypes:
+  - uid: 2923d8a4-20f7-4628-8029-52dbffd4d7dc # Social media
+handle: socialMedia
+maxAuthors: 1
+minAuthors: 1
+name: 'Social media'
+previewTargets:
+  - label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  b7562092-004c-420b-9833-77c71ec13f3c: # Craft
+    enabledByDefault: true
+    hasUrls: false
+    route: null
+    template: null
+    uriFormat: null
+type: single
+workflow: null

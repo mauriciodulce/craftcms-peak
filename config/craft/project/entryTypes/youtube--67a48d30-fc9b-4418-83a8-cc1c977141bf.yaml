@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: sky
+description: null
+fieldLayouts:
+  7bf7f252-9ec9-49a9-8c6b-fa7d912a767a:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26866-f27e-7578-ae0e-ba426e90d121 # YouTube handle
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: Handle
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: baf41598-851e-4a03-aa2a-11fb9aad7c8a
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 9618379a-bf2e-40cb-af4f-cf752d1cb6ab
+        userCondition: null
+handle: youtube
+hasTitleField: false
+icon: share-nodes
+name: YouTube
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: YouTube
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: 'YouTube: {youtubeHandle}'

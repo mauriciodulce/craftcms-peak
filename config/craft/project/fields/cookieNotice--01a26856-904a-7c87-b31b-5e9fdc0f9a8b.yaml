@@ -1,0 +1,140 @@
+handle: cookieNotice
+instructions: 'Configure an optional cookie notice.'
+name: 'Cookie notice'
+searchable: true
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 9366829f-0f42-47fd-9da3-36415f7e357e
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 6888da96-6cae-4f6c-b159-7f26abb22472
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 53ef85ef-1ce9-4e55-a4e5-b0fe500c430c
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-12T03:40:33+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a26853-c211-746e-a992-1ca7ab93e4b6 # Cookie notice
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - c47c5914-f371-4a8d-a176-f80805d57f4a
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-12T03:40:33+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, 534cd852-3523-4651-a4b6-d5abd6d8a815], [operator, in], [values, [pdf]], [fieldUid, 01a26853-c211-746e-a992-1ca7ab93e4b6], [layoutElementUid, 53ef85ef-1ce9-4e55-a4e5-b0fe500c430c]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a26853-c23e-7439-95dd-3b06c720dc78 # Cookie notice (PDF)
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - d7f90195-bae1-4695-a629-da8a6c8a1381
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-12T03:40:33+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, 7cf1b9f8-fa36-40b7-a9c0-87c12d9d90ee], [operator, in], [values, [entry]], [fieldUid, 01a26853-c211-746e-a992-1ca7ab93e4b6], [layoutElementUid, 53ef85ef-1ce9-4e55-a4e5-b0fe500c430c]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a26853-c260-7d3f-bd7e-49a3e9376165 # Cookie notice (entry)
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

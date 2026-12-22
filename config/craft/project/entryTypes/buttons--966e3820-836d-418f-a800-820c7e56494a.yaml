@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: yellow
+description: null
+fieldLayouts:
+  3304b05f-0c20-496c-b1d6-45b71b2ad05c:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-bb92-70c8-aabc-20918ed8c4fe # Buttons
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 3c805d6c-db50-410c-9dd2-73a102eebc47
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 53f91fad-796e-42bf-8130-e74bb0016721
+        userCondition: null
+handle: buttons
+hasTitleField: false
+icon: hand-pointer
+name: Buttons
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: Buttons
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: Buttons

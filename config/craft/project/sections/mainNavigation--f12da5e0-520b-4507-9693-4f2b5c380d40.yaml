@@ -1,0 +1,24 @@
+defaultPlacement: end
+enableVersioning: false
+entryTypes:
+  - uid: 73c83f68-ac0c-492e-9dbe-785e62b9b7d8 # Navigation item
+handle: mainNavigation
+maxAuthors: 1
+minAuthors: 1
+name: 'Main navigation'
+previewTargets:
+  - label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  b7562092-004c-420b-9833-77c71ec13f3c: # Craft
+    enabledByDefault: true
+    hasUrls: false
+    route: null
+    template: null
+    uriFormat: null
+structure:
+  maxLevels: 2
+  uid: 01732a67-44e8-4313-96fe-a07d7abe3dd9
+type: structure
+workflow: null

@@ -1,0 +1,14 @@
+handle: displayStandalone
+instructions: "Run PWA's in a standalone browser mode."
+name: 'Display standalone'
+searchable: true
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

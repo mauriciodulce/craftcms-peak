@@ -1,0 +1,14 @@
+handle: disableEmailDetection
+instructions: 'Disables e-mail address detection.'
+name: 'Disable e-mail detection'
+searchable: true
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

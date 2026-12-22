@@ -1,0 +1,25 @@
+handle: cards
+instructions: null
+name: Cards
+searchable: true
+settings:
+  createButtonLabel: 'Add card'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - 6b90b0d4-9029-42b4-9a7e-618585cac22f # Card
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Matrix
+warning: null

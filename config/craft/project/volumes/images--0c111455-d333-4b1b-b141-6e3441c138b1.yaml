@@ -1,0 +1,92 @@
+altTranslationKeyFormat: null
+altTranslationMethod: none
+assetTransformer: null
+disk: images
+fieldLayouts:
+  474a714e-e8e2-4b43-8907-41fe707c1012:
+    cardThumbAlignment: end
+    cardThumbStyle: auto
+    tabs:
+      - elementCondition: null
+        elements:
+          - autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\Assets\AssetTitleField
+            uid: c91d1518-ad4b-4d8b-a0b1-8fc51efac9d4
+            userCondition: null
+            warning: null
+            width: 100
+          - attribute: alt
+            class: null
+            cols: null
+            dateAdded: null
+            disabled: false
+            elementCondition: null
+            id: null
+            instructions: 'Description of the image'
+            instructionsPosition: before
+            label: 'Alt Text'
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: true
+            required: false
+            rows: null
+            tip: 'Alt texts are important for users who depend on assistive technology.'
+            title: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\Assets\AltField
+            uid: f46a75d6-dfb5-4125-a30f-23fcc8da2098
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a26861-73b2-7466-b264-c87f5c0eabfd # Exempt
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: c7239d92-ade3-4f4b-bc31-38097202587b
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Main
+        type: content
+        uid: b4cd5d7c-4c09-48b0-a320-72b11b131df5
+        userCondition: null
+handle: images
+hasUrls: true
+name: Images
+propagationMethod: custom
+sortOrder: 1
+subpath: ''
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

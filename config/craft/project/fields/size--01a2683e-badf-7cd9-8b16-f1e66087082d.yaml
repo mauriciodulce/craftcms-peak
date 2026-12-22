@@ -1,0 +1,43 @@
+handle: size
+instructions: null
+name: Size
+searchable: true
+settings:
+  customOptions: false
+  iconsOnly: false
+  options:
+    - __assoc__:
+        -
+          - label
+          - Normal
+        -
+          - value
+          - md
+        -
+          - default
+          - true
+    - __assoc__:
+        -
+          - label
+          - LG
+        -
+          - value
+          - lg
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - XL
+        -
+          - value
+          - xl
+        -
+          - default
+          - false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\ButtonGroup
+warning: null

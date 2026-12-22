@@ -1,0 +1,34 @@
+handle: image
+instructions: null
+name: Image
+searchable: true
+settings:
+  allowSelfRelations: false
+  allowSubfolders: false
+  allowUploads: true
+  branchLimit: null
+  defaultPlacement: end
+  defaultUploadLocationSource: null
+  defaultUploadLocationSubpath: null
+  maintainHierarchy: false
+  maxRelations: 1
+  minRelations: null
+  previewMode: full
+  restrictLocation: true
+  restrictedDefaultUploadSubpath: null
+  restrictedLocationSource: 'volume:0c111455-d333-4b1b-b141-6e3441c138b1' # Images
+  restrictedLocationSubpath: null
+  selectionLabel: 'Add an image'
+  showSearchInput: true
+  showSiteMenu: false
+  showUnpermittedVolumes: false
+  sources: '*'
+  targetSiteId: null
+  thumbSize: null
+  validateRelatedElements: false
+  viewMode: cards
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\Assets
+warning: null

@@ -1,0 +1,43 @@
+handle: cookieNoticeType
+instructions: 'The Cookie Banner will link to this Cookie Notice.'
+name: 'Cookie notice'
+searchable: true
+settings:
+  customOptions: false
+  iconsOnly: false
+  options:
+    - __assoc__:
+        -
+          - label
+          - None
+        -
+          - value
+          - none
+        -
+          - default
+          - true
+    - __assoc__:
+        -
+          - label
+          - Entry
+        -
+          - value
+          - entry
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - PDF
+        -
+          - value
+          - pdf
+        -
+          - default
+          - false
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\ButtonGroup
+warning: null

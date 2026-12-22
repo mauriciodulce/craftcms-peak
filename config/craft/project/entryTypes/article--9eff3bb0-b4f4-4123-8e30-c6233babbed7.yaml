@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: indigo
+description: null
+fieldLayouts:
+  d1d8c65d-5707-4a2b-9d82-d285f6adefe0:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2683e-e598-7800-83eb-32fa5cd1fc85 # Article
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 8b210998-0c31-46ac-9bf1-1c16f88261a5
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 62d91820-b1c3-4713-b383-59ecf3a79395
+        userCondition: null
+handle: article
+hasTitleField: false
+icon: newspaper
+name: Article
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: Article
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: Article
