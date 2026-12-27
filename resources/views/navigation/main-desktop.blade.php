@@ -3,7 +3,7 @@
     @desc Desktop navigation, 2 levels deep, Alpine for the subnav.
 --}}
 
-<!-- /components/navigation/main-desktop.blade.php -->
+<!-- /navigation/main-desktop.blade.php -->
 <nav class="hidden md:block" aria-label="{{ \CraftCms\Cms\t('Main navigation desktop', category: 'site') }}">
     <ul class="flex flex-wrap items-center gap-x-8">
         @foreach ($mainNavigation as $item)
@@ -72,4 +72,4 @@
         @endforeach
     </ul>
 </nav>
-<!-- End: /components/navigation/main-desktop.blade.php -->
+<!-- End: /navigation/main-desktop.blade.php -->

@@ -26,7 +26,7 @@ class AppServiceProvider extends ServiceProvider
     {
         $fieldTypes->register(PrefixedText::class);
 
-        View::composer(['components.layout.*', 'components.navigation.*', 'craftcms-peak-seo::*'], LayoutComposer::class);
+        View::composer(['layout.*', 'navigation.*', 'craftcms-peak-seo::*'], LayoutComposer::class);
 
         ErrorPage::handle404AsEntry();
     }

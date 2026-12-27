@@ -4,8 +4,6 @@
     @set page.page_builder.cards
     @param block The `cards` block entry (heading and cards).
 --}}
-@props(['block'])
-
 @use('MauricioDulce\PeakTools\Support\Button')
 
 @php
@@ -13,8 +11,8 @@
     $total = count($cards);
 @endphp
 
-<!-- /components/page-builder/cards.blade.php -->
-<x-page-builder.block class="gap-y-8">
+<!-- /page_builder/cards.blade.php -->
+@component('page_builder.block', ['class' => 'gap-y-8'])
     @if (filled($block->heading))
         <header class="span-content grid md:grid-cols-12 gap-fluid-grid-gap">
             <h2 class="md:col-start-3 md:col-span-8 text-center">{{ $block->heading }}</h2>
@@ -54,5 +52,5 @@
             </li>
         @endforeach
     </ul>
-</x-page-builder.block>
-<!-- End: /components/page-builder/cards.blade.php -->
+@endcomponent
+<!-- End: /page_builder/cards.blade.php -->

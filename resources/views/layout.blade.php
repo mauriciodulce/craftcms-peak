@@ -1,12 +1,10 @@
 {{--
     @name Layout
-    @desc The default layout file. Every page template wraps its content in <x-layout>.
+    @desc The default layout file. Every page template extends it and fills the `content` section.
     @param title Optional title of a page without an entry, prepended to the site name.
     @param entry Optional current entry (used by the SEO tags and the toolbar's edit link).
 --}}
-@props(['title' => null, 'entry' => null])
-
-<!-- /components/layout.blade.php -->
+<!-- /layout.blade.php -->
 <!doctype html>
 <html lang="{{ substr($currentSite->language ?? app()->getLocale(), 0, 2) }}" class="antialiased scroll-smooth scroll-pt-4">
     <head>
@@ -24,14 +22,14 @@
         @stack('seo_body')
         @include('craftcms-peak-tools::snippets.noscript')
         <x-craftcms-peak-tools::skip-links />
-        <x-craftcms-peak-tools::toolbar :entry="$entry" />
+        <x-craftcms-peak-tools::toolbar :entry="$entry ?? null" />
 
-        <x-layout.header />
-        {{ $slot }}
-        <x-layout.footer />
+        @include('layout.header')
+        @yield('content')
+        @include('layout.footer')
 
         @stack('body')
         @craftEndBody
     </body>
 </html>
-<!-- End: /components/layout.blade.php -->
+<!-- End: /layout.blade.php -->

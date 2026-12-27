@@ -4659,12 +4659,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/mauriciodulce/craftcms-peak-seo.git",
-                "reference": "2dcf9d350a9a952c655d54681f785067cf1035ff"
+                "reference": "1c2336594d3b69b42a91466c1ffc735e46f35783"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mauriciodulce/craftcms-peak-seo/zipball/2dcf9d350a9a952c655d54681f785067cf1035ff",
-                "reference": "2dcf9d350a9a952c655d54681f785067cf1035ff",
+                "url": "https://api.github.com/repos/mauriciodulce/craftcms-peak-seo/zipball/1c2336594d3b69b42a91466c1ffc735e46f35783",
+                "reference": "1c2336594d3b69b42a91466c1ffc735e46f35783",
                 "shasum": ""
             },
             "require": {
@@ -4706,7 +4706,7 @@
                 "source": "https://github.com/mauriciodulce/craftcms-peak-seo/tree/main",
                 "issues": "https://github.com/mauriciodulce/craftcms-peak-seo/issues"
             },
-            "time": "2026-12-23T16:06:35+00:00"
+            "time": "2026-12-27T19:58:58+00:00"
         },
         {
             "name": "mauriciodulce/craftcms-peak-tools",
@@ -4714,12 +4714,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/mauriciodulce/craftcms-peak-tools.git",
-                "reference": "3e5b25045762adc74fcbdbd041bff0fa4b06cdf7"
+                "reference": "21e81a526053ca36669e3edb57433967b2f5e0e1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mauriciodulce/craftcms-peak-tools/zipball/3e5b25045762adc74fcbdbd041bff0fa4b06cdf7",
-                "reference": "3e5b25045762adc74fcbdbd041bff0fa4b06cdf7",
+                "url": "https://api.github.com/repos/mauriciodulce/craftcms-peak-tools/zipball/21e81a526053ca36669e3edb57433967b2f5e0e1",
+                "reference": "21e81a526053ca36669e3edb57433967b2f5e0e1",
                 "shasum": ""
             },
             "require": {
@@ -4762,7 +4762,7 @@
                 "source": "https://github.com/mauriciodulce/craftcms-peak-tools/tree/main",
                 "issues": "https://github.com/mauriciodulce/craftcms-peak-tools/issues"
             },
-            "time": "2026-12-27T02:22:52+00:00"
+            "time": "2026-12-27T19:57:45+00:00"
         },
         {
             "name": "mcp/sdk",

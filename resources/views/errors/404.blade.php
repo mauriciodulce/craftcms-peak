@@ -2,7 +2,9 @@
     @name Error: 404
     @desc The 404 error template. Renders the entry selected in the `configuration` single, or a default text when there's none.
 --}}
-<x-layout :title="\CraftCms\Cms\t('Page not found', category: 'site')" :entry="$entry">
+@extends('layout', ['title' => \CraftCms\Cms\t('Page not found', category: 'site')])
+
+@section('content')
     <!-- /errors/404.blade.php -->
     <main class="page-builder" id="content">
         @if ($entry)
@@ -18,4 +20,4 @@
         @endif
     </main>
     <!-- End: /errors/404.blade.php -->
-</x-layout>
+@endsection

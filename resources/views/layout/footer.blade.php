@@ -8,7 +8,7 @@
     $year = now()->format('Y');
 @endphp
 
-<!-- /components/layout/footer.blade.php -->
+<!-- /layout/footer.blade.php -->
 <footer class="fluid-grid py-4 mt-auto">
     <div class="span-content flex flex-col gap-4 md:flex-row md:justify-between md:items-center">
         <div class="flex flex-col gap-4 md:flex-row text-xs font-bold">
@@ -33,4 +33,4 @@
         @endif
     </div>
 </footer>
-<!-- End: /components/layout/footer.blade.php -->
+<!-- End: /layout/footer.blade.php -->

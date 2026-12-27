@@ -3,7 +3,7 @@
     @desc Mobile navigation, 2 levels deep, Alpine with focus trap and collapse.
 --}}
 
-<!-- /components/navigation/main-mobile.blade.php -->
+<!-- /navigation/main-mobile.blade.php -->
 <nav
     x-data="{ mobileNavOpen: false }"
     class="md:hidden"
@@ -86,4 +86,4 @@
         </ul>
     </div>
 </nav>
-<!-- End: /components/navigation/main-mobile.blade.php -->
+<!-- End: /navigation/main-mobile.blade.php -->

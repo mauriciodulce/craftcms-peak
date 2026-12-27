@@ -4,10 +4,8 @@
     @set page.page_builder.article
     @param block The `article` block entry. Its CKEditor field is rendered chunk by chunk: text as `<x-text>`, nested entries with the component named after their entry type.
 --}}
-@props(['block'])
-
-<!-- /components/page-builder/article.blade.php -->
-<x-page-builder.block>
+<!-- /page_builder/article.blade.php -->
+@component('page_builder.block')
     <article class="contents prose stack-8">
         @foreach ($block->article?->getChunks() ?? [] as $chunk)
             @if ($chunk->getType() === 'markup')
@@ -17,5 +15,5 @@
             @endif
         @endforeach
     </article>
-</x-page-builder.block>
-<!-- End: /components/page-builder/article.blade.php -->
+@endcomponent
+<!-- End: /page_builder/article.blade.php -->
