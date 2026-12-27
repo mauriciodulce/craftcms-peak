@@ -27,6 +27,18 @@ make initial
 
 `make initial` creates your `.env`, installs the Composer dependencies, generates the app key, runs `craft:install` (which applies the project config in `config/craft/project`) and builds the frontend assets.
 
+### Demo content
+
+Want to see Peak with content? Load the demo database and images after `make initial`:
+
+```bash
+make demo
+```
+
+> **This replaces your current database.** Run `make backup-db` first if you want to keep it.
+
+Log in at `/admin` with `admin@example.com` and password `peakdemo123`. This account is for local use only: never load the demo content on a public server.
+
 ### Without DDEV
 
 You can also use [Laravel Herd](https://herd.laravel.com) or any other LAMP/LEMP environment, with any database [supported by Craft CMS 6](https://craftcms.com/docs/6.x/requirements.html): MySQL, MariaDB or PostgreSQL. This project is developed with PostgreSQL. You need PHP 8.5 or later, Composer and Node.js.
@@ -47,6 +59,56 @@ npm install
 npm run build
 ```
 
+## Deployment
+
+You need a server with PHP 8.5 or later, Composer, Node.js and a database. The document root is `public`.
+
+**First deploy**
+
+1. Create the `.env` and set at least:
+
+   ```dotenv
+   APP_ENV=production
+   APP_DEBUG=false
+   APP_URL=https://example.com
+   DB_CONNECTION=pgsql
+   DB_HOST=
+   DB_PORT=5432
+   DB_DATABASE=
+   DB_USERNAME=
+   DB_PASSWORD=
+   ```
+
+2. Install, build and set up Craft. `craft:install` asks for the admin account: use your own email and a strong password.
+
+   ```bash
+   composer install --no-dev --optimize-autoloader
+   php artisan key:generate
+   npm ci && npm run build
+   php artisan craft:install
+   ```
+
+3. Keep a queue worker running and add the scheduler to cron:
+
+   ```bash
+   php artisan queue:work
+   ```
+
+   ```cron
+   * * * * * cd /path/to/site && php artisan schedule:run >> /dev/null 2>&1
+   ```
+
+**Every next deploy**
+
+```bash
+composer install --no-dev --optimize-autoloader
+npm ci && npm run build
+php artisan craft:up
+php artisan queue:restart
+```
+
+Uploads are stored in `public` and are not in Git, so keep them between deploys and back them up together with the database. `storage` and `bootstrap/cache` must be writable.
+
 ## Commands
 
 The `Makefile` runs everything through DDEV. Run `make` to list all commands.
@@ -55,6 +117,7 @@ The `Makefile` runs everything through DDEV. Run `make` to list all commands.
 |---|---|
 | `make start` / `make stop` | Start or stop DDEV |
 | `make initial` | First install: `.env`, Composer, app key, Craft install, npm and build |
+| `make demo` | Load the demo content. Replaces the current database |
 | `make install-all` | `ddev composer install` and `ddev npm install` |
 | `make dev` | Vite dev server with HMR |
 | `make build` | Vite build |

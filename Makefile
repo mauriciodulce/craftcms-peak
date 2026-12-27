@@ -1,4 +1,4 @@
-.PHONY: start stop vendor-reinstall initial install-all composer artisan dev build npm logs clear backup-db lint format help
+.PHONY: start stop vendor-reinstall initial demo install-all composer artisan dev build npm logs clear backup-db lint format help
 .DEFAULT_GOAL := help
 
 # Everything runs through DDEV (Craft 6 runs on Laravel: Craft commands go through `ddev artisan craft:*`).
@@ -22,6 +22,12 @@ initial:
 	@grep -q '^APP_KEY=base64:' .env || ddev artisan key:generate
 	ddev artisan craft:install
 	ddev npm install && ddev npm run build
+
+## demo : load the demo content (replaces the current database)
+demo:
+	ddev import-db --file=database/demo/demo.sql.gz
+	cp -R database/demo/images/. public/images/
+	ddev artisan craft:up
 
 ## install-all : ddev composer install and npm install
 install-all:
