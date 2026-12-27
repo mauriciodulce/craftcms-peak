@@ -1,0 +1,60 @@
+handle: systemPages
+instructions: 'Configure system pages.'
+name: 'System pages'
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 0a9848b5-e2b9-47e7-b43c-4d09fe2b667e
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - e91561ba-9c4b-4fd8-a83f-71a783c9f027
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 5ea6d05a-79ce-4905-97aa-67caebc31e7a
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T15:59:18+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            14:
+                              - fieldUid
+                              - 01a2a3a0-def0-7824-b983-14b706ece05f # 404
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

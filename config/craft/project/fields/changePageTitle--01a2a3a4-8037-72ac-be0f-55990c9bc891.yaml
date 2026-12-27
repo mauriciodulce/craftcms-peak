@@ -1,0 +1,25 @@
+handle: changePageTitle
+instructions: 'Select sections where you want to add something to be part of the page title. For example: _Entry title - **Custom text** - Site title_. You can also replace the whole title using the _Replace title_ option and optionally add Twig variables.'
+name: 'Manipulate section title'
+searchable: false
+settings:
+  createButtonLabel: 'Add section default'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - eac15a08-38af-4ab7-ab1e-7b77a2ded737 # Page title
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Matrix
+warning: null

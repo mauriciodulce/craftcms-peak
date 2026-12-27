@@ -1,0 +1,14 @@
+handle: useUmami
+instructions: 'Add Umami tracking code to your head.'
+name: Umami
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

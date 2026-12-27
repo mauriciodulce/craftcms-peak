@@ -1,0 +1,82 @@
+handle: seoBasic
+instructions: 'Basic SEO settings.'
+name: Basic
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 9119c3cd-ce32-42ce-b7bb-cefd755a48e2
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - aaad3982-9fa7-402e-b5cf-1fa0e67721a5
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 597616e0-77be-475c-ba71-f0bd03768869
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-7faf-7f26-ae91-2c0bd1d65f20 # Page title
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - aeb9c81d-d184-4621-837f-10c4141b0a83
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-7fbb-7bdb-80a6-7951d65dd832 # Meta description
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

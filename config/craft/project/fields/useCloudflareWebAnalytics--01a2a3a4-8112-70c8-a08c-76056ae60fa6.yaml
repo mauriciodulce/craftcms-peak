@@ -1,0 +1,14 @@
+handle: useCloudflareWebAnalytics
+instructions: 'Add Cloudflare tracking code to your head.'
+name: 'Cloudflare Web Analytics'
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

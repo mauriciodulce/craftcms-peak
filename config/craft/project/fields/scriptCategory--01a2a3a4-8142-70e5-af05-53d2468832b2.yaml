@@ -1,0 +1,17 @@
+handle: scriptCategory
+instructions: 'When you use the consent banner, scripts will be grouped under this category.'
+name: Category
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\PlainText
+warning: null

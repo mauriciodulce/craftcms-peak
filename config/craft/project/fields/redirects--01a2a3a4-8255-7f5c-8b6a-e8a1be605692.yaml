@@ -1,0 +1,25 @@
+handle: redirects
+instructions: null
+name: Redirects
+searchable: false
+settings:
+  createButtonLabel: 'Add redirect'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - 4e61743e-92fe-46f1-a0dd-607cfb0acdf3 # Redirect
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Matrix
+warning: null

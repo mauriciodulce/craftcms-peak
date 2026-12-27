@@ -56,15 +56,6 @@ return [
             'report' => false,
         ],
 
-        'favicons' => [
-            'driver' => 'local',
-            'root' => public_path('favicons'),
-            'url' => '/favicons',
-            'visibility' => 'public',
-            'throw' => false,
-            'report' => false,
-        ],
-
         'files' => [
             'driver' => 'local',
             'root' => public_path('files'),

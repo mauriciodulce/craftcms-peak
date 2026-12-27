@@ -18,7 +18,7 @@
 
 <!-- /components/image.blade.php -->
 <figure @class(['not-prose', \App\Support\Fluid::span($size)])>
-    <x-picture :image="$set->image->eagerly()->one()" class="w-full" :sizes="$sizes" />
+    <x-craftcms-peak-tools::picture :image="$set->image->eagerly()->one()" class="w-full" :sizes="$sizes" />
 
     @if (filled($set->caption))
         <figcaption class="caption">{{ $set->caption }}</figcaption>

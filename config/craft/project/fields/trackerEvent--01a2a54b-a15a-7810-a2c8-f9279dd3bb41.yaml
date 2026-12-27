@@ -1,0 +1,17 @@
+handle: trackerEvent
+instructions: 'Add the name of the event you want to be fired on click. These events only fire in the environments where trackers are enabled. Allowed: `A-Z`, `a-z`, `0-9`, `-`, `_`.'
+name: 'Tracker event'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: my-custom-event
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\PlainText
+warning: null

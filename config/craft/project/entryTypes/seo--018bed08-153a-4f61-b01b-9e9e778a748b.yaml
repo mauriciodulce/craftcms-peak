@@ -1,0 +1,311 @@
+allowLineBreaksInTitles: false
+color: rose
+description: null
+fieldLayouts:
+  18324cdf-f355-47e7-bf1f-01cbad456091:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-803c-7e41-94c9-f842b80e7d81 # Title
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: e7cce9c5-a340-4f72-b78a-712f700bf21b
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8055-7358-b41b-42a7c645dda1 # Descriptions
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 9b2d38ad-7625-4c8c-9233-6f253da5f090
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-805d-7be7-a56d-6083c302f46f # Hreflang
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: ab50b670-bad3-4fee-97c5-c53ce46671cb
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: 'Page meta'
+        type: content
+        uid: 6b425d61-e92e-484d-9c91-23ab3b05447d
+        userCondition: null
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-806c-719d-b6cd-e458c6ac56c2 # Environments
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: cebd1304-4e76-4b73-8e7b-313f92ad1689
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8081-717c-8d58-396027d654ca # Sections
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 63194056-9fc8-4285-8ded-53da58f2b746
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Indexing
+        type: content
+        uid: 34a35bcd-79f3-42f8-aa72-00c03c343707
+        userCondition: null
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-809e-7560-8c06-6b4d374dc454 # Knowledge Graph Data
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 9490003b-9a3c-4324-b710-acef4bfc2550
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-80a9-7eb4-9a16-0c781c001b52 # Breadcrumbs
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 7c476ce4-5ced-4df3-b337-b88c60618447
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: JSON-ld
+        type: content
+        uid: 3636b04d-731a-4bc1-9137-b8fa55f35c20
+        userCondition: null
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-80b9-7b89-9766-9e76653ac6c6 # Generate Social Images
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 2511de55-cf31-4381-8da1-cad7988dca87
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-80bf-7ea3-9faa-a084f3335f0d # Defaults
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: b48cc53d-cc94-44f5-ab17-e6530e8469a6
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: 'Social Sharing'
+        type: content
+        uid: ce71d4b5-7a52-4f99-bb74-4870de8164e8
+        userCondition: null
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-80cb-7106-80f0-457d5629f86a # Sitemap
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 7c495591-56cd-44d5-8980-5b2e4893b645
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Sitemap
+        type: content
+        uid: 26df47ee-8c73-45fe-b876-d8264950e6de
+        userCondition: null
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-80d7-799d-9724-dc43bdc45d3b # Robots
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: a899b664-bcb0-42e4-a2e1-b997322e631b
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Robots
+        type: content
+        uid: b220d938-bcd8-481f-a224-a2bd3ea265b2
+        userCondition: null
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-80e7-71ba-803e-e9192cb1c399 # Environments
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 491f3f27-e9cc-4c75-8685-389f2a1ac79f
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-80f3-76ed-ab16-9f28aaa41260 # Site verifications
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 6f30cb79-2c05-4a8b-98f4-cb1debc96356
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-811c-7f06-a327-a9ce16ed05d0 # Analytics
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 6dc1b732-c762-43d5-ac96-321c2cf8ee66
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8198-7164-851b-848d2c16d0ae # Consent banner
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 5285d8ff-0958-4477-8a85-344a50924274
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Trackers
+        type: content
+        uid: a0087b90-56c5-415b-9119-e016ac54393c
+        userCondition: null
+handle: seo
+hasTitleField: false
+icon: magnifying-glass
+name: SEO
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: SEO
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

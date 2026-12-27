@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f598849c57015382f22c7f8e9777a998",
+    "content-hash": "93c3fded5e3dfc81ca6204937fc7efe2",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -4652,6 +4652,117 @@
             },
             "time": "2022-12-02T22:17:43+00:00",
             "published-time": "2022-12-02T22:55:17+00:00"
+        },
+        {
+            "name": "mauriciodulce/craftcms-peak-seo",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/mauriciodulce/craftcms-peak-seo.git",
+                "reference": "2dcf9d350a9a952c655d54681f785067cf1035ff"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/mauriciodulce/craftcms-peak-seo/zipball/2dcf9d350a9a952c655d54681f785067cf1035ff",
+                "reference": "2dcf9d350a9a952c655d54681f785067cf1035ff",
+                "shasum": ""
+            },
+            "require": {
+                "craftcms/cms": "^6.0.0-beta.6",
+                "php": "^8.5"
+            },
+            "suggest": {
+                "spatie/browsershot": "Required to generate social images (also needs the puppeteer npm package)."
+            },
+            "default-branch": true,
+            "type": "craft-plugin",
+            "extra": {
+                "name": "Peak SEO",
+                "handle": "craftcms-peak-seo",
+                "class": "MauricioDulce\\PeakSeo\\Plugin",
+                "developer": "Mauricio Dulce",
+                "developerUrl": "https://github.com/mauriciodulce"
+            },
+            "autoload": {
+                "psr-4": {
+                    "MauricioDulce\\PeakSeo\\": "src/"
+                }
+            },
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Mauricio Dulce",
+                    "homepage": "https://github.com/mauriciodulce"
+                },
+                {
+                    "name": "Studio 1902",
+                    "homepage": "https://github.com/studio1902/statamic-peak-seo"
+                }
+            ],
+            "description": "Craft CMS port of Statamic Peak SEO",
+            "support": {
+                "source": "https://github.com/mauriciodulce/craftcms-peak-seo/tree/main",
+                "issues": "https://github.com/mauriciodulce/craftcms-peak-seo/issues"
+            },
+            "time": "2026-12-23T16:06:35+00:00"
+        },
+        {
+            "name": "mauriciodulce/craftcms-peak-tools",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/mauriciodulce/craftcms-peak-tools.git",
+                "reference": "3e5b25045762adc74fcbdbd041bff0fa4b06cdf7"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/mauriciodulce/craftcms-peak-tools/zipball/3e5b25045762adc74fcbdbd041bff0fa4b06cdf7",
+                "reference": "3e5b25045762adc74fcbdbd041bff0fa4b06cdf7",
+                "shasum": ""
+            },
+            "require": {
+                "craftcms/cms": "^6.0.0-beta.6",
+                "php": "^8.5"
+            },
+            "suggest": {
+                "ext-imagick": "Required to generate favicons.",
+                "mauriciodulce/craftcms-peak-seo": "Required for the tracker events of buttons and to output the pagination links in the head."
+            },
+            "default-branch": true,
+            "type": "craft-plugin",
+            "extra": {
+                "name": "Peak Tools",
+                "handle": "craftcms-peak-tools",
+                "class": "MauricioDulce\\PeakTools\\Plugin",
+                "developer": "Mauricio Dulce",
+                "developerUrl": "https://github.com/mauriciodulce"
+            },
+            "autoload": {
+                "psr-4": {
+                    "MauricioDulce\\PeakTools\\": "src/"
+                }
+            },
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Mauricio Dulce",
+                    "homepage": "https://github.com/mauriciodulce"
+                },
+                {
+                    "name": "Studio 1902",
+                    "homepage": "https://github.com/studio1902/statamic-peak-tools"
+                }
+            ],
+            "description": "Craft CMS port of Statamic Peak Tools",
+            "support": {
+                "source": "https://github.com/mauriciodulce/craftcms-peak-tools/tree/main",
+                "issues": "https://github.com/mauriciodulce/craftcms-peak-tools/issues"
+            },
+            "time": "2026-12-27T02:22:52+00:00"
         },
         {
             "name": "mcp/sdk",
@@ -15088,7 +15199,10 @@
     ],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {},
+    "stability-flags": {
+        "mauriciodulce/craftcms-peak-seo": 20,
+        "mauriciodulce/craftcms-peak-tools": 20
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {

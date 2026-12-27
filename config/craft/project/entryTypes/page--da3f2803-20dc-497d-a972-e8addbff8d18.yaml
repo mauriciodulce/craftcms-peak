@@ -57,6 +57,34 @@ fieldLayouts:
         type: content
         uid: 47585801-e8d2-4fa3-b9d6-7242e1e8b42b
         userCondition: null
+      - elements:
+          - fieldUid: 01a2a3a4-7fc3-739d-ae4f-746a53c67312 # Basic
+            required: false
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 78648f6f-328c-4911-916c-c52e6fa90690
+            width: 100
+          - fieldUid: 01a2a3a4-7fea-754b-ae84-7484be60926e # Advanced
+            required: false
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 4674562c-4dc5-4307-a31a-5b96ad8627bb
+            width: 100
+          - fieldUid: 01a2a3a4-7fff-7c4d-934d-0b23d288a4a2 # Open Graph
+            required: false
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 6d4db4f9-08ce-4aeb-aacd-7a699c23fa42
+            width: 100
+          - fieldUid: 01a2a3a4-800c-75a9-bbef-eeea473fd3f3 # Sitemap
+            required: false
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 11e64651-ca4d-4355-9e7e-76f91f3a73f9
+            width: 100
+          - fieldUid: 01a2a3a4-8015-77f7-8e3d-9b19a0726acf # JSON-ld Schema
+            required: false
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 6b422cff-b0f2-40cd-a768-fcbbc459d79c
+            width: 100
+        name: SEO
+        uid: 65891f4e-8a2b-4c91-a908-e798c14cbfcc
 handle: page
 hasTitleField: true
 icon: file

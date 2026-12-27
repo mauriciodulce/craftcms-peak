@@ -1,0 +1,17 @@
+handle: robots
+instructions: 'Allow or block certain blockers and parts of the website. The sitemap URL will be automatically appended. View the result on: `https://yoursite.com/robots.txt`. Allows everything when empty.'
+name: Robots
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: true
+  initialRows: 4
+  multiline: true
+  placeholder: "User-agent: *\nAllow: /"
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\PlainText
+warning: null

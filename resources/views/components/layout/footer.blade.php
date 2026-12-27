@@ -19,6 +19,9 @@
                 @endif
                 {{ $copyright?->copyrightName ?: $siteName }}
             </span>
+
+            {{-- Let's users reset consent when you use the consent banner. --}}
+            <x-craftcms-peak-seo::reset-consent />
         </div>
 
         @if ($socialMedia)

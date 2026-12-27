@@ -1,0 +1,82 @@
+handle: seoSitemap
+instructions: 'Sitemap configuration.'
+name: Sitemap
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 079b78d5-644a-45d2-ac7f-6783c33be9b9
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 2b6a6acc-fd7c-4283-a30d-eb7ced564a2d
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 195243da-c560-4e4d-963e-9c44f5539539
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8004-71a5-b3bc-ffcff9031173 # Change frequency
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 2b25340b-aab2-45b9-b98a-e674e40744db
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8007-751e-8038-973a89e4dd83 # Priority
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

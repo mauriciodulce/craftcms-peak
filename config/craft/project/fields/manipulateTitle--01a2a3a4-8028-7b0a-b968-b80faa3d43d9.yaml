@@ -1,0 +1,42 @@
+handle: manipulateTitle
+instructions: 'How to manipulate the title.'
+name: 'Manipulate title'
+searchable: false
+settings:
+  customOptions: false
+  options:
+    - __assoc__:
+        -
+          - label
+          - 'Add section title'
+        -
+          - value
+          - collection_title
+        -
+          - default
+          - true
+    - __assoc__:
+        -
+          - label
+          - 'Add custom text'
+        -
+          - value
+          - custom_text
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - 'Replace title'
+        -
+          - value
+          - replace_title
+        -
+          - default
+          - false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Dropdown
+warning: null

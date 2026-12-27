@@ -1,0 +1,45 @@
+allowLineBreaksInTitles: false
+color: rose
+description: null
+fieldLayouts:
+  bc096169-8ec7-4eaa-90aa-9f67fe907dd1:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-825b-755c-bbba-b07a800d4a0a # Redirects
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: c3e95e9b-c741-4b3c-bdab-ceee9a5ecccb
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Main
+        type: content
+        uid: a79bd440-208b-4bf3-a04e-c4e312973166
+        userCondition: null
+handle: redirects
+hasTitleField: false
+icon: diamond-turn-right
+name: Redirects
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: Redirects
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

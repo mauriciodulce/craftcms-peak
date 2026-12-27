@@ -1,0 +1,21 @@
+defaultPlacement: end
+enableVersioning: false
+entryTypes:
+  - uid: 13b88c8c-7b49-4067-be39-96a415a517a7 # Redirects
+handle: redirects
+maxAuthors: 1
+minAuthors: 1
+name: Redirects
+previewTargets:
+  - label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  b7562092-004c-420b-9833-77c71ec13f3c: # Craft
+    enabledByDefault: true
+    hasUrls: false
+    route: null
+    template: null
+    uriFormat: null
+type: single
+workflow: null

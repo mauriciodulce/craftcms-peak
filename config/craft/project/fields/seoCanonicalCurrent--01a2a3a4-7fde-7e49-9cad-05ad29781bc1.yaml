@@ -1,0 +1,58 @@
+handle: seoCanonicalCurrent
+instructions: 'If this is an entry with duplicate content. Enter the original URL for this content.'
+name: 'Canonical URL (entry)'
+searchable: false
+settings:
+  allowSelfRelations: false
+  branchLimit: null
+  defaultPlacement: end
+  maintainHierarchy: false
+  maxRelations: 1
+  minRelations: null
+  selectionCondition:
+    __assoc__:
+      -
+        - elementType
+        - CraftCms\Cms\Entry\Elements\Entry
+      -
+        - fieldContext
+        - global
+      -
+        - forQuery
+        - false
+      -
+        - class
+        - CraftCms\Cms\Entry\Conditions\EntryCondition
+      -
+        - conditionRules
+        - __assoc__:
+            -
+              - operator
+              - and
+            -
+              - rules
+              -
+                - __assoc__:
+                    -
+                      - class
+                      - CraftCms\Cms\Entry\Conditions\ViewableConditionRule
+                    -
+                      - uid
+                      - dbfaab5e-0372-493b-8726-ab95b737fc47
+                    -
+                      - value
+                      - true
+  selectionLabel: 'Choose an entry'
+  showSearchInput: true
+  showSiteMenu: false
+  showUnpermittedSections: false
+  sources: '*'
+  targetSiteId: null
+  thumbSize: null
+  validateRelatedElements: false
+  viewMode: list
+tip: null
+translationKeyFormat: null
+translationMethod: none
+type: CraftCms\Cms\Field\Entries
+warning: null

@@ -1,0 +1,100 @@
+handle: trackersSiteVerifications
+instructions: 'Configure site verifications.'
+name: 'Site verifications'
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 2eec2ad2-2491-49cd-a022-73727741caa0
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - d178c6b0-6cc5-4da2-93e1-86a90e042511
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 7ec94127-6e4d-4f5c-99f6-a01aaf081b2c
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80eb-74a7-ba1a-e7dc2b18eac6 # Google site verification
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - c4aab755-5c38-40c2-ae11-2611129c401f
+                            3:
+                              - width
+                              - 75
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\LightswitchFieldConditionRule], [uid, 3c5f04ce-1f66-4f0b-a728-76266d218b2b], [value, true], [fieldUid, 01a2a3a4-80eb-74a7-ba1a-e7dc2b18eac6], [layoutElementUid, 7ec94127-6e4d-4f5c-99f6-a01aaf081b2c]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80ee-75a5-81c8-446a128e1785 # Verification key
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

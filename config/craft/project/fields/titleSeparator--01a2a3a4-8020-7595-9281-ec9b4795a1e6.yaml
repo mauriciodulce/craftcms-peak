@@ -1,0 +1,82 @@
+handle: titleSeparator
+instructions: 'Select the character to separate the page title and site title.'
+name: Separator
+searchable: false
+settings:
+  customOptions: false
+  options:
+    - __assoc__:
+        -
+          - label
+          - '|'
+        -
+          - value
+          - '|'
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - '-'
+        -
+          - value
+          - '-'
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - /
+        -
+          - value
+          - /
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - '::'
+        -
+          - value
+          - '::'
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - '>'
+        -
+          - value
+          - '>'
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - '~'
+        -
+          - value
+          - '~'
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - ·
+        -
+          - value
+          - ·
+        -
+          - default
+          - true
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Dropdown
+warning: null

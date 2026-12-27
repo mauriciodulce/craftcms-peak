@@ -2,12 +2,24 @@
     "$schema": "https://getcomposer.org/schema.json",
     "minimum-stability": "dev",
     "prefer-stable": true,
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/mauriciodulce/craftcms-peak-seo"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/mauriciodulce/craftcms-peak-tools"
+        }
+    ],
     "require": {
         "php": "^8.5",
         "craftcms/ckeditor": "6.0.0-beta.4",
         "craftcms/cms": "6.0.0-beta.6",
         "laravel/framework": "^13.17",
-        "laravel/tinker": "^3.0"
+        "laravel/tinker": "^3.0",
+        "mauriciodulce/craftcms-peak-seo": "dev-main",
+        "mauriciodulce/craftcms-peak-tools": "dev-main"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",

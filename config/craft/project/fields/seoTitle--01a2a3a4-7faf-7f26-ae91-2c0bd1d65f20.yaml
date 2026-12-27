@@ -1,0 +1,17 @@
+handle: seoTitle
+instructions: "This entry's title, defaults to title and site name."
+name: 'Page title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: 70
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\PlainText
+warning: null

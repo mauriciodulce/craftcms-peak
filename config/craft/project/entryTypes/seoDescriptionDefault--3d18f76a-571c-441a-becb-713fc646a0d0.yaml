@@ -1,0 +1,121 @@
+allowLineBreaksInTitles: false
+color: yellow
+description: null
+fieldLayouts:
+  1e6d3d00-a39c-48ce-ac07-403c66c291e3:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-801a-732f-a22b-20477d616e8f # Section
+            handle: null
+            instructions: 'The section for this fallback.'
+            instructionsPosition: before
+            label: null
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: ee7f9793-5036-4f45-bcc5-f9db0a3a9c86
+            userCondition: null
+            warning: null
+            width: 50
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8040-7f64-9c31-d9b669a610b0 # Fallback
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: a298502a-a8c9-4df4-a6a1-9057b0074e17
+            userCondition: null
+            warning: null
+            width: 50
+          - dateAdded: null
+            editCondition: null
+            elementCondition:
+              class: CraftCms\Cms\Entry\Conditions\EntryCondition
+              conditionRules:
+                operator: and
+                rules:
+                  - class: CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule
+                    fieldUid: 01a2a3a4-8040-7f64-9c31-d9b669a610b0 # Fallback
+                    layoutElementUid: a298502a-a8c9-4df4-a6a1-9057b0074e17
+                    operator: in
+                    uid: 86dc9aca-7dd3-42a8-a6cc-566e329e89eb
+                    values:
+                      - field
+              elementType: CraftCms\Cms\Entry\Elements\Entry
+              fieldContext: global
+              forQuery: false
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8044-730a-9a05-f918ac4efc45 # Field handle
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: acb21545-28f6-4fc0-a2e3-e8ada863a602
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition:
+              class: CraftCms\Cms\Entry\Conditions\EntryCondition
+              conditionRules:
+                operator: and
+                rules:
+                  - class: CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule
+                    fieldUid: 01a2a3a4-8040-7f64-9c31-d9b669a610b0 # Fallback
+                    layoutElementUid: a298502a-a8c9-4df4-a6a1-9057b0074e17
+                    operator: in
+                    uid: 9c16a46f-ab5f-4924-a3b8-c916c071cdb5
+                    values:
+                      - custom_text
+              elementType: CraftCms\Cms\Entry\Elements\Entry
+              fieldContext: global
+              forQuery: false
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-801d-7651-8bbd-27460327d927 # Custom text
+            handle: null
+            instructions: 'The custom text. Max 160 characters.'
+            instructionsPosition: before
+            label: null
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: e676600a-cf99-4adb-8bc7-fd77305511d1
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: bb60d6ed-edad-432d-8059-4792000d83da
+        userCondition: null
+handle: seoDescriptionDefault
+hasTitleField: false
+icon: null
+name: 'Description default'
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: 'Description default'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

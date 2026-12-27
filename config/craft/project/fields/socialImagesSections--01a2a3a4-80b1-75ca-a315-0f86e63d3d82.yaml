@@ -1,0 +1,9 @@
+handle: socialImagesSections
+instructions: 'Chosen sections will show a _Generate Social Images_ action in the entries overview.'
+name: 'Sections with Social Images'
+searchable: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: MauricioDulce\PeakSeo\Fields\SectionsSelect
+warning: null

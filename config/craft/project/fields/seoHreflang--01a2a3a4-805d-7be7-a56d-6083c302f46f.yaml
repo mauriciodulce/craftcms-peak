@@ -1,0 +1,60 @@
+handle: seoHreflang
+instructions: 'Set for which sites in your multisite a hreflang tag should be generated.'
+name: Hreflang
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 9448885a-4a37-45f0-9e36-1daa980d820a
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 0141d0be-0881-40ab-9a8d-b87bc06f7fda
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - e3d19843-b70d-479a-a2bd-8353178b73fa
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8058-7e97-9849-dcfd3b43c9e3 # Auto hreflang tags
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

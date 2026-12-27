@@ -1,0 +1,17 @@
+handle: schemaJsonld
+instructions: 'Custom JSON-ld objects. You can use Twig. The snippet will be wrapped in the appropriate script tag.'
+name: 'JSON-ld schema'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: true
+  initialRows: 8
+  multiline: true
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\PlainText
+warning: null

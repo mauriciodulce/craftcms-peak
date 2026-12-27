@@ -1,0 +1,9 @@
+handle: seoSection
+instructions: 'The section these settings apply to.'
+name: Section
+searchable: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: MauricioDulce\PeakSeo\Fields\SectionSelect
+warning: null

@@ -8,6 +8,11 @@ fieldLayouts:
     tabs:
       - elementCondition: null
         elements:
+          - fieldUid: 01a2a3a0-def8-7f7c-ad08-460a5e34e825 # System pages
+            required: false
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 9eb2d740-2df6-4d18-8a07-3d92bd5d609a
+            width: 100
           - dateAdded: null
             editCondition: null
             elementCondition: null

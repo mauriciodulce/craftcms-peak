@@ -1,0 +1,60 @@
+handle: seoIndexing
+instructions: 'Set default indexing behavior per section. Individual entries can override. Defaults to "Index" if not configured.'
+name: Sections
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 9d4a9d11-4612-41de-9525-37dd27cbff54
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 7d400d03-5b35-41a7-8619-daa290da4fa4
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - dac1abea-fa02-40e8-9a0b-378f6952ac95
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-807b-7e24-acf1-1d6178012550 # Section defaults
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

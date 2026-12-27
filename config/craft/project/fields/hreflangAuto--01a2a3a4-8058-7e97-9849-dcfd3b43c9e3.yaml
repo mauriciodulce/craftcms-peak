@@ -1,0 +1,14 @@
+handle: hreflangAuto
+instructions: 'Auto generate hreflang tags for all sites.'
+name: 'Auto hreflang tags'
+searchable: false
+settings:
+  default: true
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

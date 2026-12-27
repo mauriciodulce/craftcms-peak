@@ -1,0 +1,42 @@
+handle: fallbackType
+instructions: 'The fallback type.'
+name: Fallback
+searchable: false
+settings:
+  customOptions: false
+  options:
+    - __assoc__:
+        -
+          - label
+          - 'Custom field'
+        -
+          - value
+          - field
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - 'Custom text'
+        -
+          - value
+          - custom_text
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - 'First text in page builder'
+        -
+          - value
+          - page_builder
+        -
+          - default
+          - true
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Dropdown
+warning: null

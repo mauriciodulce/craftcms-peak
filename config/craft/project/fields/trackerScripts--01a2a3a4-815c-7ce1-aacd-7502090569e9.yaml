@@ -1,0 +1,25 @@
+handle: trackerScripts
+instructions: null
+name: Scripts
+searchable: false
+settings:
+  createButtonLabel: 'Add script'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - 6d62ba1a-7f7a-4027-9951-f54ed1e0ad01 # Script
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Matrix
+warning: null

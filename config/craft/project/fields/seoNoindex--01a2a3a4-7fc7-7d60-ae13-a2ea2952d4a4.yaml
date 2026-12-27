@@ -1,0 +1,43 @@
+handle: seoNoindex
+instructions: 'Instruct crawlers not to index this entry. "Inherit" uses the global indexing setting for this section. Also affects sitemap.xml inclusion.'
+name: Indexing
+searchable: false
+settings:
+  customOptions: false
+  iconsOnly: false
+  options:
+    - __assoc__:
+        -
+          - label
+          - Inherit
+        -
+          - value
+          - inherit
+        -
+          - default
+          - true
+    - __assoc__:
+        -
+          - label
+          - Index
+        -
+          - value
+          - index
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - Noindex
+        -
+          - value
+          - noindex
+        -
+          - default
+          - false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ButtonGroup
+warning: null

@@ -1,0 +1,17 @@
+handle: ogTitle
+instructions: "This entry's OG title, defaults to custom SEO title and title."
+name: 'Social title'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 4
+  multiline: false
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\PlainText
+warning: null

@@ -1,0 +1,14 @@
+handle: anonymizeIp
+instructions: "Even if you anonymize IP's you need consent according to the GDPR."
+name: "Anonymize IP's"
+searchable: false
+settings:
+  default: true
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

@@ -1,0 +1,17 @@
+handle: inlineScript
+instructions: 'The inline script tag contents (Javascript). Remove `<script>` and `</script>` tags. You can use Twig.'
+name: 'Inline script'
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: true
+  initialRows: 8
+  multiline: true
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\PlainText
+warning: null

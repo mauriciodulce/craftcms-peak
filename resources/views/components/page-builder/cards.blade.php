@@ -6,7 +6,7 @@
 --}}
 @props(['block'])
 
-@use('App\Support\Button')
+@use('MauricioDulce\PeakTools\Support\Button')
 
 @php
     $cards = $block->cards->eagerly()->all();
@@ -35,7 +35,7 @@
             >
                 <div class="stack-2">
                     @if (filled($card->button?->getUrl()))
-                        <a class="group " {{ Button::attributes($card->button) }} aria-hidden="true" tabindex="-1">
+                        <a class="group " {{ Button::attributes($card->button, trackerEvent: $card->trackerEvent) }} aria-hidden="true" tabindex="-1">
                             <h3 class="group-hover:underline">{{ $card->heading }}</h3>
                         </a>
                         <h3 class="sr-only">{{ $card->heading }}</h3>
@@ -49,7 +49,7 @@
                 </div>
 
                 @if ($card->button)
-                    <x-button :link="$card->button" :type="(string) $card->buttonType" />
+                    <x-button :link="$card->button" :type="(string) $card->buttonType" :tracker-event="$card->trackerEvent" />
                 @endif
             </li>
         @endforeach

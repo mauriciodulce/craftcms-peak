@@ -1,0 +1,14 @@
+handle: useMatomo
+instructions: 'Add the Matomo self hosted tag manager to your head.'
+name: Matomo
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

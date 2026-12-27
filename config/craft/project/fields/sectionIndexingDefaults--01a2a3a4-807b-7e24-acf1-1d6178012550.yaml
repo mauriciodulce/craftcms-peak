@@ -1,0 +1,25 @@
+handle: sectionIndexingDefaults
+instructions: null
+name: 'Section defaults'
+searchable: false
+settings:
+  createButtonLabel: 'Add section'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - ac010489-3bf1-4de2-a308-ddfb72747e15 # Indexing default
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Matrix
+warning: null

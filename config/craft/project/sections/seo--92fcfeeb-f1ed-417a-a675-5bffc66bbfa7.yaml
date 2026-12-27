@@ -1,0 +1,21 @@
+defaultPlacement: end
+enableVersioning: false
+entryTypes:
+  - uid: 018bed08-153a-4f61-b01b-9e9e778a748b # SEO
+handle: seo
+maxAuthors: 1
+minAuthors: 1
+name: SEO
+previewTargets:
+  - label: 'Primary entry page'
+    urlFormat: '{url}'
+propagationMethod: all
+siteSettings:
+  b7562092-004c-420b-9833-77c71ec13f3c: # Craft
+    enabledByDefault: true
+    hasUrls: false
+    route: null
+    template: null
+    uriFormat: null
+type: single
+workflow: null

@@ -1,0 +1,14 @@
+handle: hideByDefault
+instructions: 'Hide the consent banner by default.'
+name: 'Hide by default'
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

@@ -1,0 +1,104 @@
+handle: trackersEnvironments
+instructions: 'When to render tracker tags and the consent banner.'
+name: Environments
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 6b515216-d744-4a8a-ba59-d08837b9e447
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - ad6d6fd5-6f76-4aa2-9bd5-dd7adc06c6db
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - f55828d5-c897-4216-b30b-78f2c65ed631
+                            3:
+                              - width
+                              - 25
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80db-7cc0-a84f-50679cd565c9 # Local
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - abbe6575-6a11-4772-90bb-9ef9597ca4f2
+                            3:
+                              - width
+                              - 25
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80de-7eb8-b3bb-3150660723e8 # Staging
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 0fc1dfde-46c7-43ab-87df-d7cf142bb39e
+                            3:
+                              - width
+                              - 25
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80e1-7efd-a537-3d2a7c41da9a # Production
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

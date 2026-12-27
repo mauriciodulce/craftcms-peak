@@ -1,0 +1,43 @@
+handle: seoCanonicalType
+instructions: 'Where should the canonical URL for this entry point to.'
+name: 'Canonical URL'
+searchable: false
+settings:
+  customOptions: false
+  iconsOnly: false
+  options:
+    - __assoc__:
+        -
+          - label
+          - 'Current entry'
+        -
+          - value
+          - entry
+        -
+          - default
+          - true
+    - __assoc__:
+        -
+          - label
+          - 'Current domain'
+        -
+          - value
+          - current
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - 'External domain'
+        -
+          - value
+          - external
+        -
+          - default
+          - false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ButtonGroup
+warning: null

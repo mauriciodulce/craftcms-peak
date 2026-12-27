@@ -1,0 +1,25 @@
+handle: sectionDefaults
+instructions: 'Set fallback meta descriptions for each section.'
+name: 'Section defaults'
+searchable: false
+settings:
+  createButtonLabel: 'Add section default'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - 3d18f76a-571c-441a-becb-713fc646a0d0 # Description default
+  includeTableView: false
+  maxEntries: null
+  minEntries: null
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Matrix
+warning: null

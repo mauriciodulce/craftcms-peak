@@ -1,0 +1,14 @@
+handle: seoNofollow
+instructions: 'Instruct crawlers not to follow links on this page.'
+name: No-follow
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

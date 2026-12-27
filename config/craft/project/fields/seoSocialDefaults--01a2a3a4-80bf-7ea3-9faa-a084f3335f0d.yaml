@@ -1,0 +1,63 @@
+handle: seoSocialDefaults
+instructions: 'Default settings for Social Sharing.'
+name: Defaults
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 664119b2-0992-407d-ad55-30569e45b4aa
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - a43c5f64-f01c-4156-baa0-258dccc96b7e
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 0078dfcc-713e-4f1f-9335-e2ec38880155
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            6:
+                              - instructions
+                              - 'The default OG image. Can be overridden per entry. The recommended size is 1200px x 630px. This image will be focal cropped to this dimension.'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-7ffa-7a8f-90ff-6ad9b0cf8237 # Social image
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

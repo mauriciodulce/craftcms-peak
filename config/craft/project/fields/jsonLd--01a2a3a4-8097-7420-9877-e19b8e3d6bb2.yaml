@@ -1,0 +1,17 @@
+handle: jsonLd
+instructions: 'Add custom JSON-LD to be included on each page. This can include stuff like business hours and contact data. You can use Twig. The snippet will be wrapped in the appropriate script tag.'
+name: JSON-LD
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: true
+  initialRows: 8
+  multiline: true
+  placeholder: null
+  uiMode: normal
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\PlainText
+warning: null

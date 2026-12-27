@@ -1,0 +1,190 @@
+handle: seoAdvanced
+instructions: 'Advanced SEO settings.'
+name: Advanced
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 43654443-3fb3-4591-8a74-f7684ae72fa6
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - bdca9453-6379-4ac1-a126-1d7ee49a3200
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 29014118-6a85-424e-975e-62b37c8c4a28
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-7fc7-7d60-ae13-a2ea2952d4a4 # Indexing
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - dfdae643-1b62-499e-9859-40a322d2b492
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-7fca-7e83-8925-efe291dc60ab # No-follow
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 73d4b2dd-09c1-4b40-8d1d-680c5e97adab
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-7fcd-7cd0-a9e4-35ce76ea3483 # Canonical URL
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 360e9f21-db45-4c3a-9f47-cb4479402fbf
+                            3:
+                              - width
+                              - 75
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            5:
+                              - label
+                              - 'Canonical URL'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, 36183c04-091a-42dd-a7cd-94ec8085c3f6], [operator, in], [values, [current]], [fieldUid, 01a2a3a4-7fcd-7cd0-a9e4-35ce76ea3483], [layoutElementUid, 73d4b2dd-09c1-4b40-8d1d-680c5e97adab]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-7fde-7e49-9cad-05ad29781bc1 # Canonical URL (entry)
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 0270f037-79a4-4bff-8767-4bca070c78ac
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            5:
+                              - label
+                              - 'Canonical URL'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, 16b4f719-a63e-441f-a042-4f5517afbdab], [operator, in], [values, [external]], [fieldUid, 01a2a3a4-7fcd-7cd0-a9e4-35ce76ea3483], [layoutElementUid, 73d4b2dd-09c1-4b40-8d1d-680c5e97adab]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-7fe2-774f-9061-9ff8fb718afa # Canonical URL (external)
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

@@ -1,0 +1,60 @@
+handle: redirectsSection
+instructions: "Redirect URL's only when a 404 error hits."
+name: Redirects
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 65c5c807-7de9-4590-ad78-215610a3bec7
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - eaafae8a-530a-457a-82a5-12afb5411425
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - e8202c55-9d6a-496e-bfd6-5f6cb26d3505
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:17+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8255-7f5c-8b6a-e8a1be605692 # Redirects
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

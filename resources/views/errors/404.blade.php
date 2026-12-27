@@ -1,15 +1,21 @@
 {{--
     @name Error: 404
-    @desc The 404 error template. Craft 6 looks for `errors/{statusCode}`, then `errors/error`.
+    @desc The 404 error template. Renders the entry selected in the `configuration` single, or a default text when there's none.
 --}}
-<x-layout :title="\CraftCms\Cms\t('Page not found', category: 'site')">
+<x-layout :title="\CraftCms\Cms\t('Page not found', category: 'site')" :entry="$entry">
+    <!-- /errors/404.blade.php -->
     <main class="page-builder" id="content">
-        <section class="fluid-grid">
-            <div class="span-md stack-4">
-                <h1>{{ \CraftCms\Cms\t('Page not found', category: 'site') }}</h1>
-                <p>{{ \CraftCms\Cms\t('The page you are looking for doesn’t exist or has been moved.', category: 'site') }}</p>
-                <a class="button" href="{{ $siteUrl }}"><span>{{ \CraftCms\Cms\t('Back to home', category: 'site') }}</span></a>
-            </div>
-        </section>
+        @if ($entry)
+            @include('craftcms-peak-seo::errors.entry-content')
+        @else
+            <section class="fluid-grid">
+                <div class="span-md stack-4">
+                    <h1>{{ \CraftCms\Cms\t('Page not found', category: 'site') }}</h1>
+                    <p>{{ \CraftCms\Cms\t('The page you are looking for doesn’t exist or has been moved.', category: 'site') }}</p>
+                    <a class="button" href="{{ $siteUrl }}"><span>{{ \CraftCms\Cms\t('Back to home', category: 'site') }}</span></a>
+                </div>
+            </section>
+        @endif
     </main>
+    <!-- End: /errors/404.blade.php -->
 </x-layout>

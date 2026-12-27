@@ -1,0 +1,60 @@
+handle: seoDescriptions
+instructions: "Set fallback data per section to use as meta and OG descriptions when users don't fill in those fields."
+name: Descriptions
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 613fcd7d-0cfa-4e41-93ed-161829d8e5e2
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 9a3ef8af-a26a-403b-b3be-40090f2295bd
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 2adb1d79-7149-47d2-81bd-81cc1a7b6d07
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8050-79fb-8fd0-b3e97eb75c00 # Section defaults
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

@@ -1,0 +1,14 @@
+handle: useSocialImageGeneration
+instructions: 'Enable Social Image generation. **Important**: you need to have Puppeteer and Browsershot installed.'
+name: 'Use Social Images generation'
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

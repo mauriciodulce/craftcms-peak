@@ -1,0 +1,60 @@
+handle: seoBreadcrumbs
+instructions: 'JSON-ld Breadcrumbs'
+name: Breadcrumbs
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 9c0d0611-287d-446b-a5a9-fd4cc1ea9d9a
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 5a47f0fe-7600-47df-b198-20738b9df8df
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - b13f91f2-9767-46f1-a5c3-0845ef7912d3
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80a4-73a1-9362-36f9e31dacf7 # Breadcrumbs
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

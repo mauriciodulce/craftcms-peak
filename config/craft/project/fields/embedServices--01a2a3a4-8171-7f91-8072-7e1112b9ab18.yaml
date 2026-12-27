@@ -1,0 +1,31 @@
+handle: embedServices
+instructions: 'List embed services used to inform the end-user.'
+name: 'Embed Services'
+searchable: false
+settings:
+  addRowLabel: 'Add service'
+  columns:
+    __assoc__:
+      -
+        - col1
+        - __assoc__:
+            -
+              - heading
+              - Service
+            -
+              - handle
+              - service
+            -
+              - width
+              - ''
+            -
+              - type
+              - singleline
+  maxRows: null
+  minRows: null
+  staticRows: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Table
+warning: null

@@ -1,0 +1,25 @@
+handle: scriptFragments
+instructions: null
+name: 'Script fragments'
+searchable: false
+settings:
+  createButtonLabel: 'Add script fragment'
+  defaultIndexViewMode: cards
+  enableVersioning: false
+  entryTypes:
+    - __assoc__:
+        -
+          - uid
+          - 67f9e2e8-7125-4f9f-8e3a-45fa07362425 # Script fragment
+  includeTableView: false
+  maxEntries: null
+  minEntries: 1
+  pageSize: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  viewMode: blocks
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Matrix
+warning: null

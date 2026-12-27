@@ -1,0 +1,60 @@
+handle: seoJsonld
+instructions: 'Custom JSON-ld schema objects.'
+name: 'JSON-ld Schema'
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - d5c5bc49-b0ee-415d-a675-54f5c042ba2a
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - a48461c1-4443-4aab-85c9-4009ba1b55ce
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 29723313-8e29-4d7d-8fb6-560531664072
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8010-7487-86b7-fc381c0855e1 # JSON-ld schema
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

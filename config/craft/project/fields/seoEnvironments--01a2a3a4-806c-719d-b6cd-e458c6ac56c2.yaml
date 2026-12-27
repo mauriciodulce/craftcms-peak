@@ -1,0 +1,104 @@
+handle: seoEnvironments
+instructions: 'When to noindex and nofollow by default.'
+name: Environments
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 24f4f1a3-dc67-4e91-92cb-d3702efba08f
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 0579f8a1-b028-42d8-a992-78192663224f
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 0f3e78f0-7352-4b93-956c-6713fc6a661d
+                            3:
+                              - width
+                              - 25
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8061-75c6-9d63-0aef9524a7e6 # Local
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 8c93729a-f262-4317-a262-fed258a2e5f3
+                            3:
+                              - width
+                              - 25
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8063-7feb-9139-88b746bfc3d9 # Staging
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - b169a41f-2f9a-45d3-b69a-429cbefa63e6
+                            3:
+                              - width
+                              - 25
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8066-7a08-8177-97330f373d21 # Production
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

@@ -1,0 +1,92 @@
+allowLineBreaksInTitles: false
+color: yellow
+description: null
+fieldLayouts:
+  72e2da7f-4749-4584-9650-943126e04603:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-801a-732f-a22b-20477d616e8f # Section
+            handle: null
+            instructions: 'The section you want to change the title for.'
+            instructionsPosition: before
+            label: null
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: caec2b69-ffc7-4295-925e-04d545e8da02
+            userCondition: null
+            warning: null
+            width: 50
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8028-7b0a-b968-b80faa3d43d9 # Manipulate title
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 9a3060c8-7fc7-42b4-85f1-db9eaa55a9f0
+            userCondition: null
+            warning: null
+            width: 50
+          - dateAdded: null
+            editCondition: null
+            elementCondition:
+              class: CraftCms\Cms\Entry\Conditions\EntryCondition
+              conditionRules:
+                operator: and
+                rules:
+                  - class: CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule
+                    fieldUid: 01a2a3a4-8028-7b0a-b968-b80faa3d43d9 # Manipulate title
+                    layoutElementUid: 9a3060c8-7fc7-42b4-85f1-db9eaa55a9f0
+                    operator: in
+                    uid: 4f55fb27-6ea3-4c2d-b837-bda40ff7c1a0
+                    values:
+                      - custom_text
+                      - replace_title
+              elementType: CraftCms\Cms\Entry\Elements\Entry
+              fieldContext: global
+              forQuery: false
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-801d-7651-8bbd-27460327d927 # Custom text
+            handle: null
+            instructions: 'The custom text. You can use Twig in here.'
+            instructionsPosition: before
+            label: Text
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 7b67b4ff-5044-45be-bde3-424423726c22
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 2a402ad9-ee73-456d-a03c-d9cc2685cbd3
+        userCondition: null
+handle: seoPageTitle
+hasTitleField: false
+icon: null
+name: 'Page title'
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: 'Page title'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

@@ -1,0 +1,181 @@
+allowLineBreaksInTitles: false
+color: yellow
+description: null
+fieldLayouts:
+  80b0e0c9-0b1b-4a09-844a-b3039f9096ac:
+    cardThumbAlignment: end
+    cardThumbStyle: normal
+    tabs:
+      - elementCondition: null
+        elements:
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8122-7768-b55d-ade5f3d116ad # Type
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 6b8fd9af-2713-4bb3-bc9d-04bd870c1cd7
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition:
+              class: CraftCms\Cms\Entry\Conditions\EntryCondition
+              conditionRules:
+                operator: and
+                rules:
+                  - class: CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule
+                    fieldUid: 01a2a3a4-8122-7768-b55d-ade5f3d116ad # Type
+                    layoutElementUid: 6b8fd9af-2713-4bb3-bc9d-04bd870c1cd7
+                    operator: in
+                    uid: 4b044a4f-deac-4395-810e-b6deb64f23d1
+                    values:
+                      - script_tag
+              elementType: CraftCms\Cms\Entry\Elements\Entry
+              fieldContext: global
+              forQuery: false
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8125-7624-a0e6-dad5222d648c # Defer
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 66deab0e-ca87-484c-af80-a199f221ffc3
+            userCondition: null
+            warning: null
+            width: 50
+          - dateAdded: null
+            editCondition: null
+            elementCondition:
+              class: CraftCms\Cms\Entry\Conditions\EntryCondition
+              conditionRules:
+                operator: and
+                rules:
+                  - class: CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule
+                    fieldUid: 01a2a3a4-8122-7768-b55d-ade5f3d116ad # Type
+                    layoutElementUid: 6b8fd9af-2713-4bb3-bc9d-04bd870c1cd7
+                    operator: in
+                    uid: c0172ff0-aa15-414e-9537-e8000cd16cb8
+                    values:
+                      - script_tag
+              elementType: CraftCms\Cms\Entry\Elements\Entry
+              fieldContext: global
+              forQuery: false
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8128-749f-a6c4-245f4814f117 # Async
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: b4cb35d5-a81b-4f4a-af30-7787c351c907
+            userCondition: null
+            warning: null
+            width: 50
+          - dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-812e-70ac-b20e-5e32c8e0354d # Attributes
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 12c952dc-7517-4130-b686-d6c7661d30fe
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition:
+              class: CraftCms\Cms\Entry\Conditions\EntryCondition
+              conditionRules:
+                operator: and
+                rules:
+                  - class: CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule
+                    fieldUid: 01a2a3a4-8122-7768-b55d-ade5f3d116ad # Type
+                    layoutElementUid: 6b8fd9af-2713-4bb3-bc9d-04bd870c1cd7
+                    operator: in
+                    uid: 40ac967a-efb7-4c69-ae35-a0fe8f8393ad
+                    values:
+                      - script_tag
+              elementType: CraftCms\Cms\Entry\Elements\Entry
+              fieldContext: global
+              forQuery: false
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8131-710a-b6ca-72447dfe6a16 # Source
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 84f57efc-eb17-4977-9996-9c4f13b8c178
+            userCondition: null
+            warning: null
+            width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition:
+              class: CraftCms\Cms\Entry\Conditions\EntryCondition
+              conditionRules:
+                operator: and
+                rules:
+                  - class: CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule
+                    fieldUid: 01a2a3a4-8122-7768-b55d-ade5f3d116ad # Type
+                    layoutElementUid: 6b8fd9af-2713-4bb3-bc9d-04bd870c1cd7
+                    operator: in
+                    uid: 633c76aa-405f-4cb0-b8ac-95364b9d4a81
+                    values:
+                      - inline_script
+              elementType: CraftCms\Cms\Entry\Elements\Entry
+              fieldContext: global
+              forQuery: false
+            elementEditCondition: null
+            fieldUid: 01a2a3a4-8133-7f1a-a310-bfb1a272a991 # Inline script
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: true
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: b9bd271e-3e9f-4494-a7c5-7499928c0e47
+            userCondition: null
+            warning: null
+            width: 100
+        icon: null
+        name: Content
+        type: content
+        uid: 9d886be0-c924-4b28-b808-ad5ac51c5df5
+        userCondition: null
+handle: seoScriptFragment
+hasTitleField: false
+icon: null
+name: 'Script fragment'
+showExpiryDateField: false
+showPostDateField: false
+showSlugField: false
+showStatusField: false
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: 'Script fragment'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

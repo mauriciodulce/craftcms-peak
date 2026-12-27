@@ -1,0 +1,46 @@
+handle: scriptAttributes
+instructions: 'Add attributes and their values to the `<script>` tag.'
+name: Attributes
+searchable: false
+settings:
+  addRowLabel: 'Add Attribute'
+  columns:
+    __assoc__:
+      -
+        - col1
+        - __assoc__:
+            -
+              - heading
+              - Attribute
+            -
+              - handle
+              - attribute
+            -
+              - width
+              - ''
+            -
+              - type
+              - singleline
+      -
+        - col2
+        - __assoc__:
+            -
+              - heading
+              - Value
+            -
+              - handle
+              - value
+            -
+              - width
+              - ''
+            -
+              - type
+              - singleline
+  maxRows: null
+  minRows: null
+  staticRows: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Table
+warning: null

@@ -1,0 +1,300 @@
+handle: seoKnowledgeGraph
+instructions: 'JSON-ld Schema'
+name: 'Knowledge Graph Data'
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - e8480365-4f0f-4f07-8b5b-486974de1efd
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 635aac34-1b45-4d57-bbb1-6012f824c3df
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - edfcf680-5309-4883-bf3a-6f82cb1b79bb
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8084-7f4b-a3d5-4757fdc3b27d # Type
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 976f2423-2670-4b40-8714-2ae7d27de69b
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, 2ceefb83-da1b-4b15-9ff1-89f4597ce9f7], [operator, in], [values, [organization]], [fieldUid, 01a2a3a4-8084-7f4b-a3d5-4757fdc3b27d], [layoutElementUid, edfcf680-5309-4883-bf3a-6f82cb1b79bb]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8087-7ed4-9688-7ed7035c5464 # Organization name
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 1a25404c-6ff4-4002-88bf-b3fb3fd06af8
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, 110643f6-c825-4a33-b163-befb3cd8ab0c], [operator, in], [values, [organization]], [fieldUid, 01a2a3a4-8084-7f4b-a3d5-4757fdc3b27d], [layoutElementUid, edfcf680-5309-4883-bf3a-6f82cb1b79bb]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-808b-7010-a89d-9936e2a755b0 # Organization alternate name
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 3666dece-36c9-426c-835b-6d415c1813af
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, a964084e-0940-4be2-a8a3-0c8da4075fb6], [operator, in], [values, [organization]], [fieldUid, 01a2a3a4-8084-7f4b-a3d5-4757fdc3b27d], [layoutElementUid, edfcf680-5309-4883-bf3a-6f82cb1b79bb]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-808d-7ff7-bee6-12e5fa29ff62 # Organization description
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 757e9390-cab3-485f-8c6f-24986f036ab8
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, 9d456e71-4115-414a-a174-4721794079f5], [operator, in], [values, [organization]], [fieldUid, 01a2a3a4-8084-7f4b-a3d5-4757fdc3b27d], [layoutElementUid, edfcf680-5309-4883-bf3a-6f82cb1b79bb]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8091-77b6-b3ce-c6d4f45aaf12 # Organization logo
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 96bbd9be-13f5-4bd0-8cdd-45df8b72bec2
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, 1f9b84d4-3fd6-4af4-b197-e24ae9eed829], [operator, in], [values, [person]], [fieldUid, 01a2a3a4-8084-7f4b-a3d5-4757fdc3b27d], [layoutElementUid, edfcf680-5309-4883-bf3a-6f82cb1b79bb]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8094-77d7-b6ce-f0ab2795785d # Person name
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 99c2ffbc-1fb6-4bda-81ad-b0eb16276bbe
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - true
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\OptionsFieldConditionRule], [uid, fb556214-7cf4-4281-9486-2a95cd4931ca], [operator, in], [values, [custom]], [fieldUid, 01a2a3a4-8084-7f4b-a3d5-4757fdc3b27d], [layoutElementUid, edfcf680-5309-4883-bf3a-6f82cb1b79bb]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-8097-7420-9877-e19b8e3d6bb2 # JSON-LD
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

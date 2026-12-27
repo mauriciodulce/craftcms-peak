@@ -1,0 +1,100 @@
+handle: seoSitemapSettings
+instructions: 'Configure the sitemap.xml.'
+name: Sitemap
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 3f810fd8-aaa8-4d5e-9d25-2afe48252896
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 16f516b9-8767-4b9d-a9fe-6d698f48c0e5
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 9f8c78cf-7a47-42d0-a566-aa58582c28f0
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80c3-7893-b6ee-031384132f73 # Use Sitemap
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - db438c12-446e-4a11-9b40-decbfec9d115
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\LightswitchFieldConditionRule], [uid, 8b397139-3f0e-4678-b5b4-53af3c0e8e7b], [value, true], [fieldUid, 01a2a3a4-80c3-7893-b6ee-031384132f73], [layoutElementUid, 9f8c78cf-7a47-42d0-a566-aa58582c28f0]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80c6-7441-bd98-a3837d0228a6 # Sections
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

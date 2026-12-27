@@ -1,0 +1,14 @@
+handle: embeds
+instructions: "Only load in third party embedded video's from the `video` article set after consent."
+name: Embeds
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+  showLabelsInCards: false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Lightswitch
+warning: null

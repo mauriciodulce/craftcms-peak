@@ -1,0 +1,82 @@
+handle: sitemapChangeFrequency
+instructions: 'How often to instruct search engines to crawl.'
+name: 'Change frequency'
+searchable: false
+settings:
+  customOptions: false
+  options:
+    - __assoc__:
+        -
+          - label
+          - Always
+        -
+          - value
+          - always
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - Hourly
+        -
+          - value
+          - hourly
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - Daily
+        -
+          - value
+          - daily
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - Weekly
+        -
+          - value
+          - weekly
+        -
+          - default
+          - true
+    - __assoc__:
+        -
+          - label
+          - Monthly
+        -
+          - value
+          - monthly
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - Yearly
+        -
+          - value
+          - yearly
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - Never
+        -
+          - value
+          - never
+        -
+          - default
+          - false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\Dropdown
+warning: null

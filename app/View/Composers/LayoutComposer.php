@@ -18,7 +18,6 @@ class LayoutComposer
     {
         $view->with([
             'configuration' => $this->configuration(),
-            'browserAppearance' => $this->browserAppearance(),
             'socialMedia' => $this->socialMedia(),
             'mainNavigation' => $this->mainNavigation(),
         ]);
@@ -27,11 +26,6 @@ class LayoutComposer
     private function configuration(): ?Entry
     {
         return once(fn () => Entry::find()->section('configuration')->one());
-    }
-
-    private function browserAppearance(): ?Entry
-    {
-        return once(fn () => Entry::find()->section('browserAppearance')->one());
     }
 
     /**

@@ -1,0 +1,12 @@
+handle: sitemapSections
+instructions: 'Select which sections to include in the sitemap.xml.'
+name: Sections
+searchable: false
+settings:
+  defaultSections:
+    - pages
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: MauricioDulce\PeakSeo\Fields\SectionsSelect
+warning: null

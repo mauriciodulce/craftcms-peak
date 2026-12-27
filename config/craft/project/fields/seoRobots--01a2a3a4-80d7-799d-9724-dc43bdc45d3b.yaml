@@ -1,0 +1,60 @@
+handle: seoRobots
+instructions: 'Configure the robots.txt'
+name: Robots
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - 13a6c85f-b48a-4668-89de-a058d4874bb6
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 649d6b3a-5fb8-4a2e-9d52-c6fa1fe8cbd9
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 1a7617cb-f57a-4df1-9bac-2083ce045bc1
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80d2-730e-8888-32de8f134686 # Robots
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null

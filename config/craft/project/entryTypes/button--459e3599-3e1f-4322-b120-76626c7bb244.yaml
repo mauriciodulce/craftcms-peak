@@ -40,6 +40,32 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          - dateAdded: null
+            editCondition: null
+            elementCondition:
+              class: CraftCms\Cms\Entry\Conditions\EntryCondition
+              conditionRules:
+                operator: and
+                rules:
+                  - class: MauricioDulce\PeakTools\Conditions\TrackerEventsConditionRule
+                    uid: 2c16551f-3499-477c-8f69-24e9596174c7
+                    value: true
+              elementType: CraftCms\Cms\Entry\Elements\Entry
+              fieldContext: global
+              forQuery: false
+            elementEditCondition: null
+            fieldUid: 01a2a54b-a15a-7810-a2c8-f9279dd3bb41 # Tracker event
+            handle: null
+            instructions: null
+            instructionsPosition: before
+            label: null
+            required: false
+            tip: null
+            type: CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+            uid: 87fb4a26-9f28-48ca-bd3e-6548122b99fa
+            userCondition: null
+            warning: null
+            width: 100
         icon: null
         name: Content
         type: content

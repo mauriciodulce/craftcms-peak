@@ -1,0 +1,63 @@
+handle: trackerType
+instructions: 'The type of tracking you want added on each page.'
+name: 'Tracker type'
+searchable: false
+settings:
+  customOptions: false
+  iconsOnly: false
+  options:
+    - __assoc__:
+        -
+          - label
+          - None
+        -
+          - value
+          - none
+        -
+          - default
+          - true
+    - __assoc__:
+        -
+          - label
+          - 'Google Analytics'
+        -
+          - value
+          - gtag
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - 'Google Tag Manager'
+        -
+          - value
+          - gtm
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - 'Server-side Tag Manager'
+        -
+          - value
+          - sgtm
+        -
+          - default
+          - false
+    - __assoc__:
+        -
+          - label
+          - 'Custom scripts'
+        -
+          - value
+          - scripts
+        -
+          - default
+          - false
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ButtonGroup
+warning: null

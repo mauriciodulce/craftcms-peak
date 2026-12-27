@@ -18,14 +18,14 @@
         {{-- Add a size utility and use different styling when called as a CKEditor set. --}}
         <div class="span-md flex flex-wrap gap-3 not-prose">
             @foreach ($buttons as $button)
-                <x-button :link="$button->button" :type="(string) $button->buttonType" />
+                <x-button :link="$button->button" :type="(string) $button->buttonType" :tracker-event="$button->trackerEvent" />
             @endforeach
         </div>
     @else
         {{-- The styling when called from any other component or template. --}}
         <div @class(['flex flex-wrap gap-3', $class])>
             @foreach ($buttons as $button)
-                <x-button :link="$button->button" :type="(string) $button->buttonType" class="" />
+                <x-button :link="$button->button" :type="(string) $button->buttonType" :tracker-event="$button->trackerEvent" class="" />
             @endforeach
         </div>
     @endif

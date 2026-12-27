@@ -7,17 +7,18 @@
     @param small Boolean. Renders a small button.
     @param faux Boolean. For faux button wrapped in an actual button/anchor.
     @param ariaLabel Override the aria label.
+    @param trackerEvent The name of the event to fire on click (the `trackerEvent` field).
     @param class Add custom CSS classes.
 --}}
-@props(['link' => null, 'as' => 'a', 'type' => 'button', 'small' => false, 'faux' => false, 'ariaLabel' => null, 'class' => ''])
+@props(['link' => null, 'as' => 'a', 'type' => 'button', 'small' => false, 'faux' => false, 'ariaLabel' => null, 'trackerEvent' => null, 'class' => ''])
 
-@use('App\Support\Button')
+@use('MauricioDulce\PeakTools\Support\Button')
 
 <!-- /components/button.blade.php -->
 @if (filled($link?->getLabel()))
     <{{ $as }}
         {{ $attributes->class([$type === 'inline' ? 'button-inline' : 'button', 'button--small' => $small, $class]) }}
-        @unless ($faux) {{ Button::attributes($link, $as) }} @endunless
+        @unless ($faux) {{ Button::attributes($link, $as, $trackerEvent) }} @endunless
         @if ($ariaLabel) aria-label="{{ $ariaLabel }}" @endif
     >
         <span>{{ Button::label($link) }}</span>

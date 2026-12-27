@@ -1,0 +1,140 @@
+handle: seoGenerateSocialImages
+instructions: 'Automatically generate Social Images'
+name: 'Generate Social Images'
+searchable: false
+settings:
+  fieldLayouts:
+    __assoc__:
+      -
+        - dc9e282b-eb0e-436d-a980-69d32f302d0d
+        - __assoc__:
+            0:
+              - tabs
+              -
+                - __assoc__:
+                    0:
+                      - uid
+                      - 6302adba-334c-4da2-9617-2743f71067fe
+                    1:
+                      - name
+                      - Content
+                    5:
+                      - type
+                      - content
+                    6:
+                      - elements
+                      -
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 447f164e-6642-44ff-9ec6-b9112bb28b63
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80ae-7214-b42d-06e1bb9412d5 # Use Social Images generation
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 991440fa-5ca3-4a59-88cc-6760280ea6e1
+                            3:
+                              - width
+                              - 50
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\LightswitchFieldConditionRule], [uid, f7fe06f6-01d2-4c07-95fb-a18ea4eb94b9], [value, true], [fieldUid, 01a2a3a4-80ae-7214-b42d-06e1bb9412d5], [layoutElementUid, 447f164e-6642-44ff-9ec6-b9112bb28b63]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80b1-75ca-a315-0f86e63d3d82 # Sections with Social Images
+                        - __assoc__:
+                            0:
+                              - type
+                              - CraftCms\Cms\FieldLayout\LayoutElements\CustomField
+                            2:
+                              - uid
+                              - 39f44ba5-8e25-47c5-95d4-6f2454b94c0d
+                            3:
+                              - width
+                              - 100
+                            4:
+                              - dateAdded
+                              - '2026-12-23T16:03:16+00:00'
+                            7:
+                              - instructionsPosition
+                              - before
+                            10:
+                              - required
+                              - false
+                            13:
+                              - elementCondition
+                              - __assoc__:
+                                  -
+                                    - elementType
+                                    - CraftCms\Cms\Field\Elements\ContentBlock
+                                  -
+                                    - fieldContext
+                                    - global
+                                  -
+                                    - forQuery
+                                    - false
+                                  -
+                                    - class
+                                    - CraftCms\Cms\Element\Conditions\ElementCondition
+                                  -
+                                    - conditionRules
+                                    - __assoc__: [[operator, and], [rules, [{ __assoc__: [[class, CraftCms\Cms\Field\Conditions\LightswitchFieldConditionRule], [uid, b587812f-4519-49f0-a1a4-3a65f12ac8cb], [value, true], [fieldUid, 01a2a3a4-80ae-7214-b42d-06e1bb9412d5], [layoutElementUid, 447f164e-6642-44ff-9ec6-b9112bb28b63]] }]]]
+                            14:
+                              - fieldUid
+                              - 01a2a3a4-80b4-7224-871b-b233d2b188c6 # Use noSandbox() for Social Images generation
+            4:
+              - cardThumbAlignment
+              - end
+            5:
+              - cardThumbStyle
+              - normal
+  viewMode: pane
+tip: null
+translationKeyFormat: null
+translationMethod: site
+type: CraftCms\Cms\Field\ContentBlock
+warning: null
